@@ -1,0 +1,675 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head><meta name="ms-sp-authoring-source" content="agent"><style data-sp-site-theme>:root{--colorBrandBackground:#197a56;--colorBrandBackgroundHover:#166e4e;--colorBrandBackground2:#f2faf7;--colorBrandForeground1:#197a56;--colorNeutralForeground1:#333333;--colorNeutralForeground2:#858585;--colorNeutralForegroundOnBrand:#ffffff;--colorNeutralBackground1:#ffffff;--colorNeutralBackground2:#f8f8f8;--colorNeutralStroke1:#d0d0d0;--fontFamily:'Segoe UI', 'Segoe UI Web (West European)', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', sans-serif;}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>GC Creative Work Blueprint | 2026–2027</title>
+<style>
+:root{
+  --font-head:"Henderson BCG Serif","BCG Henderson Serif",Georgia,"Times New Roman",serif;
+  --font-numbers:"BCG Henderson Serif","Henderson BCG Serif",Georgia,serif;
+  --font-body:"Henderson BCG Sans","BCG Henderson Sans","Microsoft YaHei",Arial,sans-serif;
+  --radius:5px;
+}
+html[data-theme="light"]{
+ --bg:#F5F5F3;--bg-2:#EEEEEB;--surface:#F0EFEC;--line:#DAD9D5;
+ --ink:#202021;--ink-2:#555454;--ink-3:#797874;
+ --accent:#C321B7;--numeric-emphasis:#CD55E3;--subtle-accent:#F3EFF4;
+ --tag-bg:#E9E8E5;--accent-border:#E7C2E3;color-scheme:light;
+}
+html[data-theme="dark"]{
+ --bg:#2C2C2C;--bg-2:#282828;--surface:#171717;--line:#484848;
+ --ink:#FAFAFA;--ink-2:#E0DEE2;--ink-3:#BDB9C0;
+ --accent:#D46CE7;--numeric-emphasis:#D46CE7;--subtle-accent:#382B38;
+ --tag-bg:#333333;--accent-border:#77547D;color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;min-width:320px;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer} a{color:inherit} a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+button:disabled{cursor:not-allowed;opacity:.45}
+::selection{background:var(--accent);color:#fff}
+#loadbar{position:fixed;inset:0 auto auto 0;height:2px;width:0;background:var(--accent);z-index:210;transition:width .6s}
+.topbar{height:60px;position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:24px;padding:0 5.9vw;z-index:80}
+.brand{display:flex;align-items:center;gap:13px;flex-shrink:0;font-size:12px;font-weight:800;letter-spacing:.04em}
+.brandmark{width:34px;height:30px;border:1px solid var(--ink);display:grid;place-items:center;font-family:var(--font-head);font-weight:800;font-size:16px}
+.brand .sub{font-size:10px;color:var(--ink-3);letter-spacing:.09em;font-weight:600;display:block}
+.toplinks{display:flex;align-items:center;gap:5px;margin-left:auto}
+.tool{border:1px solid transparent;padding:6px 10px;background:none;border-radius:4px;white-space:nowrap;font-size:12px;color:var(--ink-2)}
+.tool:hover,.tool.active{color:var(--ink);background:var(--surface)}
+.tool.strong{border:1px solid var(--line);color:var(--ink)}
+.tool.icon{font-size:16px;padding:4px 8px;line-height:1.3}
+.header-sep{height:20px;width:1px;background:var(--line);margin:0 5px}
+button.purple{background:var(--accent);color:white;border:1px solid var(--accent);padding:9px 17px;border-radius:4px;font-weight:600}
+main{padding:0 5.9vw 90px;max-width:2000px;margin:auto}
+.hero{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(250px,.7fr);align-items:end;gap:30px;padding:75px 0 57px}
+.kicker{font-size:11px;letter-spacing:.19em;color:var(--ink-3);text-transform:uppercase;font-weight:700}
+h1,h2,h3,p{margin:0}
+h1{font-family:var(--font-head);font-size:clamp(52px,6.6vw,103px);line-height:1.02;letter-spacing:-.046em;font-weight:700;margin-top:16px}
+h1 em{color:var(--accent);font-style:italic;font-weight:700}
+.hero-side{padding-bottom:12px;max-width:390px;justify-self:end;font-size:16px;line-height:1.55;color:var(--ink-2)}
+.hero-side .meta{margin-top:26px;padding-top:13px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;font-size:11px;letter-spacing:.06em;color:var(--ink-3)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.stat{padding:24px 20px 24px 0;min-width:0}.stat:not(:first-child){padding-left:26px;border-left:1px solid var(--line)}
+.stat .number{font-family:var(--font-numbers);font-weight:800;font-style:italic;font-size:clamp(39px,4.5vw,67px);line-height:1.03;letter-spacing:-.055em;color:var(--numeric-emphasis)}
+.stat .number.smallnumber{font-size:clamp(31px,3.2vw,50px);padding-top:7px}
+.stat .caption{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--ink-3);margin-top:10px;text-transform:uppercase}
+.stat .explain{font-size:12px;color:var(--ink-2);margin-top:3px}
+.section{padding-top:68px}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:26px}
+.section-head h2{font:700 clamp(30px,3.25vw,48px)/1.11 var(--font-head);letter-spacing:-.028em;margin-top:10px}
+.section-note{font-size:13px;color:var(--ink-3);max-width:350px;line-height:1.5;text-align:right}
+.timeline-head{display:grid;grid-template-columns:260px minmax(0,1fr) 108px;gap:16px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.months{display:grid;grid-template-columns:repeat(8,1fr)}
+.month{font-size:10px;font-weight:700;color:var(--ink-3);letter-spacing:.12em}
+.month:last-child{text-align:right}
+.timeline-row{display:grid;grid-template-columns:260px minmax(0,1fr) 108px;gap:16px;align-items:center;min-height:63px;border-bottom:1px solid var(--line);cursor:pointer}
+.timeline-row:hover{background:var(--bg-2)}
+.tline-name{display:flex;align-items:center;gap:10px;min-width:0;font-size:13px;font-weight:650}
+.tline-name span:first-child{color:var(--ink-3);font-size:10px;width:48px;flex:none}
+.tline-name span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{position:relative;height:28px;display:flex;align-items:center;background:repeating-linear-gradient(90deg,transparent 0,transparent calc(12.5% - 1px),var(--line) calc(12.5% - 1px),var(--line) 12.5%)}
+.bar{height:7px;position:absolute;border-radius:0;background:var(--ink-3);min-width:8px;transition:width .2s}
+.bar .end-dot{position:absolute;right:-4px;top:-4px;width:15px;height:15px;background:var(--accent);border:3px solid var(--bg);border-radius:100%}
+.today-line{position:absolute;top:0;bottom:0;width:1px;background:var(--accent);opacity:.65}
+.date-meta{text-align:right;font-size:12px;font-weight:700;white-space:nowrap}
+.date-meta small{display:block;color:var(--ink-3);font-weight:400;font-size:10px}
+.timeline-caption{display:flex;justify-content:space-between;gap:12px;color:var(--ink-3);font-size:11px;padding-top:12px}
+.index-tools{display:flex;gap:11px;align-items:center;flex-wrap:wrap}
+.pill{background:transparent;border:1px solid var(--line);border-radius:4px;padding:7px 10px;color:var(--ink-2);font-size:12px}
+.pill.active{border-color:var(--accent);color:var(--accent)}
+.searchbox{border:none;border-bottom:1px solid var(--line);padding:8px 2px;width:170px;background:transparent;font-size:12px;border-radius:0}
+.portfolio-row{display:grid;grid-template-columns:70px minmax(0,2.2fr) minmax(130px,1.1fr) 110px 105px 30px;align-items:center;gap:18px;border-bottom:1px solid var(--line);padding:20px 2px;cursor:pointer;transition:background .18s}
+.portfolio-row:first-child{border-top:1px solid var(--ink)}
+.portfolio-row:hover,.portfolio-row.selected{background:var(--bg-2)}
+.portfolio-row.selected{box-shadow:inset 3px 0 0 var(--accent)}
+.portfolio-row .code{font-size:11px;color:var(--ink-3);font-weight:800}
+.portfolio-row .title{font-family:var(--font-head);font-size:clamp(20px,1.85vw,28px);font-weight:700;line-height:1.2}
+.portfolio-row .stream{font-size:11px;color:var(--ink-3);margin-top:7px}
+.portfolio-row .stage{color:var(--ink-2);font-size:12px}
+.portfolio-row .date{font-size:12px;font-weight:700}
+.portfolio-row .progress-label{font-size:13px;font-family:var(--font-numbers);font-style:italic;font-weight:700}
+.meter{height:3px;background:var(--line);margin-top:8px;position:relative}
+.meter-fill{height:100%;background:var(--accent);width:0%}
+.empty{padding:36px 0;color:var(--ink-3)}
+.project-detail{margin-top:76px;border-top:2px solid var(--ink);padding-top:26px}
+.detail-heading{display:grid;grid-template-columns:minmax(0,1fr) 245px;gap:30px;align-items:start}
+.detail-heading h2{font:700 clamp(35px,3.7vw,55px)/1.1 var(--font-head);letter-spacing:-.027em;margin:13px 0 17px}
+.detail-description{max-width:850px;color:var(--ink-2);font-size:15px;line-height:1.58}
+.target-block{border-left:1px solid var(--line);padding:12px 0 14px 22px}
+.target-block .t-date{font:italic 800 clamp(27px,2.8vw,40px)/1.1 var(--font-numbers);color:var(--numeric-emphasis);display:block;margin:12px 0 8px}
+.target-block small{font-size:11px;color:var(--ink-3)}
+.detail-insights{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:22px;margin-top:28px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.insight-value{font-size:14px;margin-top:7px;line-height:1.5}
+.insight-value.accent{color:var(--accent)}
+.tabbar{display:flex;gap:25px;border-bottom:1px solid var(--line);margin:30px 0 16px}
+.tab{border:none;background:none;padding:0 0 12px;font-weight:700;font-size:13px;border-bottom:2px solid transparent;color:var(--ink-3)}
+.tab.active{border-bottom-color:var(--accent);color:var(--ink)}
+.stage-group{margin:21px 0 0}
+.stage-head{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:11px;letter-spacing:.13em;color:var(--ink-3);font-weight:700;text-transform:uppercase;margin-bottom:3px;padding:13px 0}
+.stage-head span:last-child{font-weight:400;letter-spacing:.03em;text-transform:none}
+.ms-row{border-bottom:1px solid var(--line)}
+.ms-summary{width:100%;display:grid;grid-template-columns:42px minmax(0,1fr) 120px 112px 22px;gap:16px;align-items:center;border:0;background:none;text-align:left;padding:16px 0}
+.ms-summary:hover{color:var(--accent)}
+.ms-index{font-size:11px;color:var(--ink-3)}
+.ms-title{font-size:15px;font-weight:650}
+.ms-date{color:var(--ink-2);font-size:12px;white-space:nowrap}
+.status{font-size:11px;color:var(--ink-2);white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.status:before{content:'';height:6px;width:6px;border-radius:50%;background:var(--ink-3);display:inline-block}
+.status.complete{color:var(--accent)}.status.complete:before{background:var(--accent)}
+.status.progress:before{background:var(--ink)}.status.blocked:before{background:#D96D72}
+.expand-mark{font-size:19px;text-align:right;color:var(--ink-3);font-weight:300}
+.ms-extra{padding:5px 0 23px 58px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;animation:rise .24s ease-out}
+.ms-criteria{font-size:15px;color:var(--ink-2);line-height:1.55;margin:8px 0 12px}
+.ms-help{font-size:12px;color:var(--ink-3);margin-top:14px}
+.ms-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{display:flex;flex-direction:column;min-width:0;gap:6px}
+.field label{font-size:10px;letter-spacing:.12em;color:var(--ink-3);text-transform:uppercase;font-weight:700}
+.field input,.field select,.field textarea,.form-input{background:var(--bg-2);border:1px solid var(--line);border-radius:3px;padding:9px 10px;min-height:38px;width:100%;font-size:12px;outline:none}
+.field textarea{min-height:90px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent)}
+.field.wide{grid-column:1/-1}
+.prompt{font-size:12px;color:var(--ink-3)}
+.project-note{border-top:1px solid var(--line);padding-top:16px;margin-top:16px;font-size:13px;color:var(--ink-2)}
+.monthbar{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:20px 0 26px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.month-copy{max-width:560px;color:var(--ink-2);font-size:13px}
+.monthselect{width:180px;border:1px solid var(--line);padding:9px 11px;background:var(--bg-2);font-size:13px}
+.update-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.update-grid .field textarea{min-height:116px;font-size:14px;line-height:1.55}
+.update-action{display:flex;justify-content:space-between;align-items:center;margin-top:20px;gap:15px}
+.savehint{font-size:12px;color:var(--ink-3)}
+.datadisclaimer{margin:65px 0 0;padding:19px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:30px;font-size:12px;color:var(--ink-3)}
+.datadisclaimer strong{color:var(--ink-2)}
+.overlay{position:fixed;inset:0;z-index:150;background:var(--bg);padding:70px 5.9vw 40px;overflow:auto}
+.overlay[hidden],.notes[hidden],.toast[hidden]{display:none!important}
+.overlay-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:42px}
+.overlay h2{font:700 clamp(39px,4.2vw,60px)/1.1 var(--font-head);margin-top:12px}
+.close-button{border:1px solid var(--line);width:38px;height:38px;background:transparent;font-size:21px;border-radius:5px;flex-shrink:0}
+.navigator{display:grid;grid-template-columns:repeat(auto-fill,minmax(245px,1fr));gap:16px}
+.navtile{border:1px solid var(--line);background:var(--surface);aspect-ratio:16/9;border-radius:8px;text-align:left;padding:19px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.navtile:hover,.navtile.active{border-color:var(--accent)}
+.navtile .code{font-size:11px;color:var(--ink-3)}
+.navtile .name{font:700 clamp(18px,2vw,25px)/1.17 var(--font-head)}
+.navtile .due{font-size:11px;color:var(--ink-3)}
+.notes{position:fixed;z-index:140;right:0;top:0;bottom:0;width:min(440px,92vw);background:var(--bg-2);border-left:1px solid var(--line);padding:32px;overflow-y:auto;box-shadow:-16px 0 40px rgba(0,0,0,.06)}
+.notes h2{font:700 32px/1.17 var(--font-head);margin:24px 0 16px}
+.notes p{font-size:14px;color:var(--ink-2);line-height:1.6;margin-bottom:16px}
+.notes .note-group{border-top:1px solid var(--line);padding-top:17px;margin-top:19px}
+.toast{position:fixed;z-index:170;bottom:24px;right:24px;background:var(--ink);color:var(--bg);padding:12px 18px;font-size:12px;max-width:320px;border-radius:4px}
+.bottomline{position:fixed;bottom:0;right:0;left:0;border-top:1px solid var(--line);background:var(--bg);padding:8px 5.9vw;display:flex;justify-content:space-between;gap:18px;align-items:center;font-size:10px;letter-spacing:.05em;color:var(--ink-3);z-index:75}
+.bottomline b{color:var(--ink-2);font-weight:600}
+@keyframes rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:1080px){
+ .timeline-head,.timeline-row{grid-template-columns:180px minmax(0,1fr) 92px}.portfolio-row{grid-template-columns:62px minmax(0,2fr) minmax(105px,1fr) 95px 72px 20px;gap:11px}.detail-insights{grid-template-columns:1fr 1fr 1.3fr}
+}
+@media(max-width:760px){
+ .topbar{height:auto;min-height:59px;padding:8px 18px;gap:10px;flex-wrap:wrap}.brand{font-size:10px}.toplinks{gap:1px}.tool{padding:6px;font-size:11px}.toplinks .hide-mobile{display:none}.header-sep{display:none}
+ main{padding:0 18px 65px}.hero{grid-template-columns:1fr;gap:16px;padding:38px 0 30px}h1{font-size:clamp(46px,11vw,70px)}.hero-side{justify-self:start;max-width:590px;font-size:14px;padding:0}.hero-side .meta{margin-top:12px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat{padding:18px 9px 18px 0}.stat:nth-child(3){border-left:none;padding-left:0;border-top:1px solid var(--line)}.stat:nth-child(4){border-top:1px solid var(--line)}.stat:not(:first-child){padding-left:14px}.stat:nth-child(3){padding-left:0}
+ .section{padding-top:45px}.section-head{align-items:flex-start;flex-direction:column;gap:13px;margin-bottom:16px}.section-note{text-align:left}.section-head h2{font-size:32px}.timeline-head{grid-template-columns:1fr 70px;gap:8px}.timeline-head .months{display:none}.timeline-row{grid-template-columns:minmax(0,1fr) 90px;gap:6px;padding:13px 0;min-height:80px}.timeline-row .track{grid-column:1/-1;grid-row:2;height:16px}.tline-name{grid-column:1;grid-row:1}.date-meta{grid-column:2;grid-row:1}.month{font-size:9px}.timeline-caption{font-size:10px}
+ .portfolio-row{grid-template-columns:49px minmax(0,1fr) 70px 16px;gap:10px;align-items:start;padding:18px 3px}.portfolio-row .code{grid-column:1;grid-row:1}.portfolio-row .title-wrap{grid-column:2;grid-row:1}.portfolio-row .title{font-size:22px}.portfolio-row .date{grid-column:3;grid-row:1;text-align:right}.portfolio-row .arrow{grid-column:4;grid-row:1}.portfolio-row .stage{grid-column:2;grid-row:2}.portfolio-row .prog{grid-column:3;grid-row:2;text-align:right}.portfolio-row .progress-label{font-size:12px}
+ .detail-heading{grid-template-columns:1fr;gap:14px}.detail-heading h2{font-size:39px}.target-block{border-left:0;border-top:1px solid var(--line);padding:11px 0}.target-block .t-date{font-size:32px}.detail-insights{grid-template-columns:1fr 1fr;gap:14px}.detail-insights>div:last-child{grid-column:1/-1}.ms-summary{grid-template-columns:26px minmax(0,1fr) 74px 16px;gap:8px}.ms-summary .ms-title{font-size:14px}.ms-summary .status{grid-column:2;grid-row:2}.ms-summary .ms-date{grid-column:3;grid-row:1;font-size:11px;text-align:right}.ms-summary .expand-mark{grid-column:4;grid-row:1}.ms-extra{padding:5px 0 20px;display:grid;grid-template-columns:1fr;gap:16px}.ms-fields{grid-template-columns:1fr 1fr}.ms-fields .field.wide{grid-column:1/-1}
+ .monthbar{align-items:start;flex-direction:column}.update-grid{grid-template-columns:1fr}.datadisclaimer{flex-direction:column;gap:5px}.bottomline{padding:7px 18px}.bottomline span:last-child{display:none}.overlay{padding:80px 18px 40px}.navigator{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}.navtile{padding:13px}.notes{padding:22px}
+}
+@media(max-width:390px){.topbar{gap:0}.tool{font-size:10px;padding:5px}.brand .sub{display:none}.brandmark{width:28px;height:28px}.index-tools{gap:7px}.searchbox{width:100%}.stats .number{font-size:40px}.ms-fields{grid-template-columns:1fr}.portfolio-row .title{font-size:20px}}
+@media(max-width:760px){.bottomline{font-size:11px;min-height:31px}.bottomline span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bottomline b{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+@media print{.topbar,.bottomline,.tool,.index-tools,.ms-extra,.overlay,.notes{display:none!important} main{padding:0 20px} .section{page-break-inside:avoid}.project-detail{page-break-before:always} body{background:white;color:black}.portfolio-row,.timeline-row{break-inside:avoid}}
+
+/* Blueprint navigation / larger metadata (DS locked tokens retained) */
+:root{--meta-size:13px}
+.page-tabs{position:sticky;top:60px;z-index:78;display:flex;align-items:stretch;gap:0;width:100%;overflow-x:auto;overflow-y:hidden;background:var(--bg-2);border-bottom:1px solid var(--line);padding:0 5.9vw;scrollbar-width:thin;scrollbar-color:var(--line) transparent;scroll-snap-type:x proximity}
+.page-tabs::-webkit-scrollbar{height:4px}
+.page-tabs::-webkit-scrollbar-thumb{background:var(--line)}
+.page-tab{min-height:49px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;flex:none;gap:7px;padding:11px 17px;border:0;border-bottom:3px solid transparent;background:none;color:var(--ink-2);font-size:13px;font-weight:650;scroll-snap-align:start}
+.page-tab:first-child{padding-left:0;margin-right:14px}
+.page-tab:hover{color:var(--ink)}
+.page-tab.active{color:var(--ink);border-bottom-color:var(--accent)}
+.page-tab .tab-num{font:italic 700 14px/1 var(--font-numbers);color:var(--accent)}
+[data-dashboard-section][hidden],#detail[hidden]{display:none!important}
+body.project-mode .project-detail{margin-top:0;border-top:0;padding-top:0}
+body.project-mode main{padding-top:31px}
+.project-page-controls{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 0 23px;margin-bottom:32px;border-bottom:1px solid var(--line)}
+.page-back,.page-step{background:none;border:0;color:var(--ink-2);font-size:13px;font-weight:650;padding:7px 4px}
+.page-back:hover,.page-step:hover{color:var(--accent)}
+.project-paging{display:flex;gap:20px;align-items:center}
+.page-position{font-size:13px;color:var(--ink-3);font-weight:600}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.stat .caption,.stat .explain{font-size:var(--meta-size);letter-spacing:.035em}
+.kicker{font-size:12px;letter-spacing:.12em}
+.brand .sub{font-size:11px}
+.hero-side .meta,.section-note,.month,.month:last-child,.timeline-caption,.tline-name,.date-meta small,.portfolio-row .stream,.portfolio-row .stage,.portfolio-row .date,.project-detail .target-block small,.stage-head,.ms-index,.ms-date,.status,.field label,.prompt,.savehint,.bottomline,.navtile .due,.navtile .code{font-size:var(--meta-size)}
+.tline-name{font-weight:650;display:block;line-height:1.32}
+.tline-name .tline-project{display:block;font-size:14px;color:var(--ink);white-space:normal;overflow-wrap:anywhere}
+.tline-name .tline-stream{display:block;font-size:12px;font-weight:400;color:var(--ink-3);margin-top:3px}
+.timeline-head,.timeline-row{grid-template-columns:minmax(210px,275px) minmax(0,1fr) 103px}
+.month{font-size:12px;letter-spacing:0;text-align:center!important}
+.month strong{display:block;font-weight:700;color:var(--ink-2);font-size:11px}
+.month small{display:block;font-size:11px;font-weight:550}
+.portfolio-row{grid-template-columns:minmax(0,2.2fr) minmax(135px,1.05fr) 100px 105px 28px}
+.portfolio-row .title-wrap{min-width:0}
+.portfolio-row .stream{font-size:13px;margin-top:6px}
+.portfolio-row .code{display:none}
+.portfolio-row .stage{font-size:13px}
+.ms-title{font-size:16px}
+.ms-date{font-size:13px}
+.field input,.field select,.field textarea,.form-input{font-size:14px}
+.field label{letter-spacing:.06em}
+.target-block .field label{font-size:12px}
+.navtile .code{font-size:13px}
+.hero{padding-top:61px}
+.hero-side{font-size:16px}
+.detail-status-wrap{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:16px}
+.detail-status-wrap label{font-weight:700;font-size:13px;color:var(--ink-2)}
+.detail-status-wrap select{border:1px solid var(--line);background:var(--bg-2);padding:8px 12px;border-radius:3px;font-size:14px;min-width:145px}
+@media(max-width:1080px){.timeline-head,.timeline-row{grid-template-columns:minmax(170px,215px) minmax(0,1fr) 92px}.portfolio-row{grid-template-columns:minmax(0,2fr) minmax(100px,1fr) 95px 80px 22px}}
+@media(max-width:760px){
+ .page-tabs{top:60px;padding:0 18px}.page-tab{font-size:13px;padding:10px 14px;min-height:48px}.page-tab:first-child{padding-left:0;margin-right:6px}
+ .stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stat{border-left:1px solid var(--line)!important;border-top:none!important;padding:16px 8px!important}.stat:first-child{border-left:0!important;padding-left:0!important}.stat .number{font-size:clamp(29px,7vw,42px)}.stat .caption{font-size:11px}.stat .explain{font-size:11px}
+ .hero{padding-top:36px}.hero-side{font-size:15px}
+ .timeline-head{grid-template-columns:minmax(0,1fr) 95px}.timeline-row{grid-template-columns:minmax(0,1fr) 95px}.date-meta{font-size:13px}
+ .portfolio-row{grid-template-columns:minmax(0,1fr) 84px 20px;gap:10px}.portfolio-row .title-wrap{grid-column:1;grid-row:1}.portfolio-row .stage{grid-column:1;grid-row:2}.portfolio-row .date{grid-column:2;grid-row:1}.portfolio-row .prog{grid-column:2;grid-row:2}.portfolio-row .arrow{grid-column:3;grid-row:1}.portfolio-row .stream{font-size:12px}.portfolio-row .date{font-size:12px}.portfolio-row .title{font-size:22px}
+ .project-page-controls{align-items:flex-start}.project-paging{gap:9px}.page-back,.page-step{font-size:12px}.page-position{font-size:12px}
+ .kicker{font-size:12px}.section-note,.timeline-caption,.prompt,.stage-head,.ms-index,.ms-date,.status,.field label{font-size:12px}
+ body.project-mode main{padding-top:20px}
+}
+@media(max-width:390px){.topbar{gap:7px}.page-tabs{top:59px}.project-paging{gap:5px}.page-position{font-size:11px}.page-back,.page-step{font-size:11px}.stats .number{font-size:30px}.stat .explain{display:none}.tline-name .tline-project{font-size:14px}}
+
+
+/* GC creative blueprint · v3 editorial refinements */
+.hero-year{display:inline-block;font:700 clamp(24px,2.15vw,34px)/1.12 var(--font-head);letter-spacing:-.02em;color:var(--ink-2);vertical-align:baseline;white-space:nowrap}
+.hero h1{font-size:clamp(44px,5.55vw,82px);line-height:1.04}
+.ds-official-logo{display:block;flex:none;width:98px;height:36px;object-fit:contain;margin-left:15px}
+html[data-theme="dark"] .ds-official-logo{filter:invert(1)}
+.topbar .brand{font-size:13px;letter-spacing:.05em}
+.stats .stat:last-child .caption{font-size:14px;letter-spacing:.015em}
+.stats .stat:last-child .explain{font-size:14px;letter-spacing:0;font-weight:550}
+.timeline-head,.timeline-row{grid-template-columns:minmax(330px,385px) minmax(0,1fr) 92px;gap:13px}
+.tline-name{display:block;min-width:0;line-height:1.25}
+.tline-name span.tline-project{width:auto;flex:auto;font-family:var(--font-body);font-weight:800;font-size:15px;color:var(--ink);white-space:nowrap;overflow:visible;overflow-wrap:normal;letter-spacing:-.01em}
+.tline-name span.tline-stream{width:auto;flex:auto;white-space:normal;overflow:visible;text-overflow:clip;font-size:12px;color:var(--ink-3);margin-top:5px;font-weight:500}
+.months .month{font-size:12px}
+.portfolio-row{grid-template-columns:minmax(0,2.35fr) minmax(135px,1.03fr) 90px 100px 25px;gap:14px;padding:21px 2px}
+.portfolio-row .title-wrap{display:grid;grid-template-columns:47px minmax(0,1fr);align-items:start;gap:14px;min-width:0}
+.portfolio-row .project-meta{min-width:0}
+.portfolio-row .priority-index{font:italic 700 28px/1.05 var(--font-numbers);color:var(--numeric-emphasis);padding-top:1px}
+.portfolio-row .title{font-size:clamp(21px,1.78vw,26px);line-height:1.16}
+.portfolio-row .people{margin-top:8px;color:var(--ink-2);font-size:13px;line-height:1.45;overflow-wrap:normal}
+.portfolio-row .people b{color:var(--ink-3);font-weight:750;letter-spacing:.10em;font-size:11px;margin-right:6px}
+.detail-team{margin:16px 0 0;color:var(--ink-2);font-size:15px;line-height:1.5;max-width:650px}
+.detail-team strong{display:inline-block;font-size:12px;letter-spacing:.08em;color:var(--ink-3);margin-right:9px}
+@media (min-width:901px) and (max-width:1220px){
+ .timeline-head,.timeline-row{grid-template-columns:minmax(308px,340px) minmax(0,1fr) 83px;gap:10px}
+ .tline-name .tline-project{font-size:14px;letter-spacing:-.025em}
+ .portfolio-row{grid-template-columns:minmax(0,2.1fr) minmax(110px,1fr) 85px 85px 20px;gap:10px}
+}
+@media(max-width:900px){
+ .timeline-head,.timeline-row{grid-template-columns:minmax(0,1fr) 95px;gap:10px}
+ .tline-name .tline-project{white-space:normal;overflow-wrap:break-word;font-size:15px}
+ .ds-official-logo{width:81px;height:30px;margin-left:5px}
+ .portfolio-row{grid-template-columns:minmax(0,1fr) 90px 23px;gap:12px}
+ .portfolio-row .title-wrap{grid-column:1;grid-row:1;grid-template-columns:35px minmax(0,1fr);gap:9px}
+ .portfolio-row .priority-index{font-size:25px}
+ .portfolio-row .stage{grid-column:1;grid-row:2;margin-left:44px}
+ .portfolio-row .date{grid-column:2;grid-row:1}
+ .portfolio-row .prog{grid-column:2;grid-row:2}
+ .portfolio-row .arrow{grid-column:3;grid-row:1}
+ .portfolio-row .people{font-size:12px}
+ .stats .stat:last-child .explain{display:block!important;font-size:11px;line-height:1.35;letter-spacing:0}
+}
+@media(max-width:760px){
+ .hero h1{font-size:clamp(42px,9.1vw,62px)}
+ .hero-year{font-size:clamp(21px,5.2vw,30px)}
+ .topbar{gap:10px}
+ .brand{flex:1;min-width:0}
+ .toplinks{flex:none}
+ .ds-official-logo{width:73px;height:27px;margin-left:2px}
+}
+@media(max-width:390px){
+ .ds-official-logo{width:64px;height:24px;margin-left:0}
+ .topbar{gap:5px}
+ .toplinks .tool{padding:6px 6px}
+ .portfolio-row .title{font-size:20px}
+}
+
+
+/* v4 · assigned ownership, displayed beside the milestone name */
+.ms-main{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 14px;min-width:0;line-height:1.35}
+.ms-main .ms-title{display:inline-block;min-width:0}
+.ms-assignee{display:inline-flex;align-items:baseline;gap:6px;font-size:13px;white-space:nowrap;line-height:1.4}
+.ms-assignee-caption{font-size:11px;font-weight:700;letter-spacing:.065em;color:var(--ink-3)}
+.ms-assignee strong{font-size:13px;font-weight:700;color:var(--ink-2)}
+.ms-assignee.assigned strong{color:var(--ink)}
+.ms-assignee.assigned:before{content:'';width:5px;height:5px;background:var(--accent);border-radius:50%;align-self:center}
+.ms-assignee.unassigned strong{color:var(--ink-3);font-weight:600}
+@media(max-width:760px){
+ .ms-main{grid-column:2;grid-row:1;display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
+ .ms-summary .ms-date{grid-column:3;grid-row:1}
+ .ms-summary .status{grid-column:2;grid-row:2}
+ .ms-assignee{font-size:12px;white-space:normal}
+ .ms-assignee-caption{font-size:10px}
+ .ms-assignee strong{font-size:12px}
+}
+
+/* v5: dynamic milestone editing and reorder */
+.milestone-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:22px 0 8px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.milestone-total{font-size:12px;color:var(--ink-3);font-weight:700;letter-spacing:.12em}
+.add-milestone{border:1px solid var(--ink);padding:11px 17px;background:var(--ink);color:var(--bg);border-radius:3px;font-size:13px;font-weight:700}
+.add-milestone:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+.add-editor{background:var(--bg-2);border:1px solid var(--line);padding:22px 25px;margin:19px 0 29px}
+.add-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:19px}
+.add-fields .field label{font-size:12px}
+.add-fields .field input,.add-fields .field select,.add-fields .field textarea{font-size:14px}
+.add-actions{display:flex;justify-content:flex-end;gap:12px;margin-top:16px}
+.stage-actions{display:inline-flex;align-items:center;gap:15px}
+.stage-head .stage-add{border:1px solid var(--line);background:transparent;color:var(--ink-2);font:700 12px var(--font-body);border-radius:3px;letter-spacing:0;padding:6px 10px;text-transform:none}
+.stage-head .stage-add:hover{border-color:var(--accent);color:var(--accent)}
+.ms-line{display:grid;grid-template-columns:27px minmax(0,1fr);align-items:stretch;gap:6px}
+.ms-line .ms-summary{min-width:0}
+.drag-handle{display:flex;align-items:center;justify-content:center;border:0;background:transparent;color:var(--ink-3);font-size:21px;cursor:grab;touch-action:auto;padding:2px;width:27px}
+.drag-handle:hover,.drag-handle:focus-visible{color:var(--accent);background:var(--bg-2);outline:1px solid var(--line)}
+.drag-handle:active{cursor:grabbing}
+.ms-row.dragging{opacity:.48}
+.ms-row.drag-before{box-shadow:inset 0 3px 0 var(--accent)}
+.ms-row.drag-after{box-shadow:inset 0 -3px 0 var(--accent)}
+.ms-row .ms-extra{padding-left:34px}
+.milestone-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:25px}
+.milestone-actions button{font-size:12px;border:1px solid var(--line);padding:9px 10px;background:transparent;color:var(--ink-2);border-radius:3px}
+.milestone-actions button:hover{border-color:var(--ink);color:var(--ink)}
+.milestone-actions .delete-task{color:#ad3548;border-color:transparent}
+.milestone-actions .delete-task:hover{color:#ad3548;border-color:#ad3548}
+@media(max-width:760px){
+ .ms-line{grid-template-columns:23px minmax(0,1fr);gap:3px}
+ .drag-handle{width:23px;font-size:18px}
+ .ms-row .ms-extra{padding-left:0}
+ .add-editor{padding:17px 13px}
+ .add-fields{grid-template-columns:1fr}
+ .stage-actions{gap:8px}
+ .stage-head .stage-add{white-space:nowrap;padding:6px 8px}
+ .milestone-toolbar{margin-top:15px}
+ .add-milestone{padding:10px 12px}
+}
+</style>
+</head>
+<body>
+<div id="loadbar"></div>
+<header class="topbar">
+  <div class="brand" aria-label="Design Studios Creative Portfolio"><span>GC CREATIVE<span class="sub">PROJECT BLUEPRINT</span></span></div>
+  <nav class="toplinks" aria-label="Dashboard tools">
+    <button class="tool" id="overviewBtn" title="Open project navigator">Projects</button>
+    <button class="tool" id="notesBtn">Notes</button>
+    <span class="header-sep"></span>
+    <button class="tool" id="themeBtn" aria-label="Switch to dark theme" aria-pressed="false">Light</button>
+    <button class="tool hide-mobile" id="excelExportBtn" title="Download current portfolio as an Excel workbook (.xlsx)">Export Excel</button>
+    <button class="tool hide-mobile" id="exportBtn" title="Download backup data as JSON for re-import">Export JSON</button>
+    <button class="tool hide-mobile" id="importBtn" title="Load previously exported JSON">Import</button>
+    <button class="tool icon" id="moreBtn" title="Data options">⋯</button>
+  </nav>
+  <img class="ds-official-logo" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iOTgiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCA5OCAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzIxMl8zNzEpIj4KPHBhdGggZD0iTTE3LjQ4ODQgMzUuOTkzNEMxNC45MTExIDM1Ljk5MzQgMTIuMjgzIDM1LjQxMDQgOS43NDk5MSAzNC4yMTM0QzUuNDgwOSAzMi4xODE2IDIuMTEwNzUgMjguNTA0NSAwLjUwNTE4MiAyNC4xMjcyVjI0LjEyMjhDLTAuNTI4MzkgMjEuNzk3MyAwLjA1MjQ0MTcgMTkuMzYzNSAxLjk4NzA4IDE3LjkxOTJDMy41Mjg2IDE2Ljc2ODYgNS45ODQ0NCAxNi4zNzc2IDcuOTk4NTggMTguMTAwM0M4LjQ1MzUzIDE4LjQ4OSA4Ljg1MTA1IDE4Ljk4ODEgOS4xODQ1NCAxOS41ODQ0QzkuMzAxNTkgMTkuNzk0MiA5LjQxNjQzIDIwLjAwNjIgOS41MzEyNyAyMC4yMTgyQzEwLjAzMDQgMjEuMTM5MSAxMC41MDA4IDIyLjAwNzEgMTEuMTcyMiAyMi43NDI1TDExLjE4NzYgMjIuNzYwMkMxMy43NzYgMjUuODUyMSAxNy43NTc5IDI3LjU3NDcgMjEuNTc2NCAyNy4yNTQ0QzI1LjUwNzUgMjcuMDYwMSAyOS4xMzYgMjQuNzc2NSAzMS4zMDI1IDIxLjE1MDJDMzMuNDkxMSAxNy40ODYzIDMzLjc3ODIgMTMuMTU1NSAzMi4wNjg5IDkuNTY4ODhDMzEuNjYyNSA4LjY1Njc4IDMxLjIxNjQgNy45Njc3MyAzMC43OTQ2IDcuMzU4MTlMMzEuNzAyMyA2LjczMDk4QzMxLjc5NSA2Ljg2NTcgMzEuODkgNy4wMDQ4MyAzMS45ODUgNy4xNDgzOEwzMi4wMDA0IDcuMTM5NTVDMzQuNTE4MSAxMC43NzAzIDM1LjY2NDMgMTQuODk4IDM1LjMxOTggMTkuMDc0MkMzNS4wMDYyIDIyLjg2NjIgMzMuNDM4MSAyNi41OTg1IDMwLjkwOTQgMjkuNTg0NEMyNy4zNTE1IDMzLjc4MDUgMjIuNTE1IDM2LjAwMDEgMTcuNDg2MiAzNi4wMDAxTDE3LjQ4ODQgMzUuOTkzNFpNNC45MTk5NSAxOC4wMzg0QzQuMDY5NjggMTguMDM4NCAzLjI2NTc5IDE4LjM0MSAyLjY0NzQxIDE4LjgwMjZDMS41MDEyMSAxOS42NTk1IDAuNTE4NDMyIDIxLjQ1MDUgMS41MTY2NyAyMy42ODc3TDEuNTM4NzUgMjMuNzQzQzMuMDQ3MTUgMjcuODU3NCA2LjIxMTkxIDMxLjMwOTIgMTAuMjIwMyAzMy4yMTc0QzE3LjIyNzggMzYuNTI3OSAyNS4wMTk0IDM0LjgyMDcgMzAuMDY4IDI4Ljg2NjZDMzIuNDUwOSAyNi4wNTUyIDMzLjkyNjIgMjIuNTQzNyAzNC4yMTk5IDE4Ljk3OTJDMzQuMzAxNyAxNy45ODU0IDM0LjI5NSAxNi45OTE2IDM0LjE5NzkgMTYuMDA4OEMzMy45NzkyIDE3Ljk2NzggMzMuMzI3NyAxOS45MTU2IDMyLjI1MjIgMjEuNzE1NkMyOS44OTU3IDI1LjY2MjEgMjUuOTMxNSAyOC4xNDQ1IDIxLjY1MTQgMjguMzU2NUMxNy41MDE3IDI4LjcwMzIgMTMuMTY0MiAyNi44MzQ4IDEwLjM0ODQgMjMuNDc3OUM5LjU5MDkgMjIuNjQ1MyA5LjA2NTI4IDIxLjY3OCA4LjU1OTUzIDIwLjc0MzhDOC40NDY5IDIwLjUzNjIgOC4zMzQyNyAyMC4zMjg2IDguMjE5NDMgMjAuMTIzMkM3Ljk0OTk5IDE5LjYzOTYgNy42MzQxOCAxOS4yNDIxIDcuMjc4NjEgMTguOTM5NUM2LjUzMjE0IDE4LjMwMTIgNS43MDYxNyAxOC4wNDA2IDQuOTE3NzQgMTguMDQwNkw0LjkxOTk1IDE4LjAzODRaIiBmaWxsPSIjMUExQTFBIi8+CjxwYXRoIGQ9Ik0xNy45MzAyIDM1LjgzNDRDMTcuNzM1OCAzNS44MzQ0IDE3LjU0ODEgMzUuODMgMTcuMzYyNiAzNS44MjEyTDE1Ljc1MDQgMzUuNzM5NUwxNy4wNzMzIDM0LjgxNjNDMTcuMDczMyAzNC44MTYzIDE3LjkyNTcgMzQuMjEzNCAxOC44NTc3IDMzLjEwMjVDMjIuMzIyOCAyOS4wMTI0IDIxLjc3NzMgMjIuMzczNyAxNy42OTE2IDE4Ljg5MDlDMTcuMTA0MiAxOC4zNjk3IDE2LjQ3MDMgMTcuOTMyNCAxNS43OTkgMTcuNDcwOUMxNS4yODQ0IDE3LjExNTMgMTQuNzQ5OSAxNi43NDY1IDE0LjI0ODYgMTYuMzQ0NUMxMS42Nzc5IDE0LjM2NTcgMTAuMzA4NyAxMS4wNDg2IDEwLjc3MjUgNy44OTQ4N0MxMS4zMjAyIDMuMzAzNDIgMTUuNjcwOSAtMC4zMTQwNzcgMjAuMjczNCAwLjAyMTYxMjhDMjQuNTE1OSAwLjQzMDE4MyAyOC40MzgxIDIuNjQwODggMzEuMzI5IDYuMjQ1MTNDMzQuMTExNyA5LjcxNDY2IDM1LjU5MzYgMTQuMTM2MSAzNS4zOTQ5IDE4LjM3ODZDMzUuMjQ2OSAyNS40Nzg4IDMwLjQyMzYgMzIuMjE2OSAyMy42Njc4IDM0Ljc1NDVDMjEuNzQ0MiAzNS40NTAyIDE5LjY5MDMgMzUuODM0NCAxNy45MjggMzUuODM0NEgxNy45MzAyWk0xOS43MDM2IDMzLjgxNTlDMTkuNDIwOSAzNC4xNTE2IDE5LjE0NyAzNC40NDMxIDE4Ljg5NzUgMzQuNjkyNkMyMC4yOTU1IDM0LjU4NDQgMjEuODMyNiAzNC4yNDY1IDIzLjI5MDIgMzMuNzE4N0MyOS42Mjg1IDMxLjMzOCAzNC4xNTU5IDI1LjAxNTEgMzQuMjk1IDE4LjM0MUMzNC40ODI4IDE0LjM1MDMgMzMuMDg3IDEwLjE5ODMgMzAuNDY5OSA2LjkzNjM4QzI3Ljc2NjggMy41NjYyMyAyNC4xMTM5IDEuNTAxMyAyMC4xODI4IDEuMTIxNDRDMTYuMTY1NiAwLjgzNDMzNiAxMi4zNTE1IDQuMDAxMzEgMTEuODY3OSA4LjA0MDYzQzExLjQ1OTMgMTAuODE4OSAxMi42NjI5IDEzLjczMTkgMTQuOTMzMiAxNS40NzY2QzE1LjQxMjUgMTUuODYzMSAxNS45MjkzIDE2LjIxODcgMTYuNDI4NCAxNi41NjMyQzE3LjA5NzYgMTcuMDI0OCAxNy43ODY2IDE3LjUwMTggMTguNDE4MiAxOC4wNTgzQzIwLjU4OTIgMTkuOTA2OCAyMS45NzgzIDIyLjY4NTEgMjIuMjI1NyAyNS42NzU0QzIyLjQ3MyAyOC42NjU3IDIxLjU1NDMgMzEuNjMzOSAxOS43MDM2IDMzLjgxNTlaIiBmaWxsPSIjMUExQTFBIi8+CjxwYXRoIGQ9Ik00OS42OTM5IDguOTE3NTdDNDkuNjkzOSA3LjU2NDg4IDQ4Ljc1NzQgNy4wNTY3NCA0Ny40OTc2IDYuOTc1OTJDNDguNjg4NyA2Ljg4Mzk5IDQ5LjIzMTIgNi4wMjgzMyA0OS4yMzEyIDUuMTAzOTdDNDkuMjMxMiAzLjc0MDE3IDQ4LjA2MzQgMy4wNDYxNSA0Ni40MjI3IDMuMDQ2MTVINDEuMDM2MlYxMS4xMzdINDYuNjU0MUM0OC41MjcgMTEuMTM3IDQ5LjY5MzkgMTAuMzk3NiA0OS42OTM5IDguOTE3NTdaTTQxLjk5NDkgMy45MjQwM0g0Ni4yODMzQzQ3LjQzOSAzLjkyNDAzIDQ4LjI2MDMgNC4yMjQwNyA0OC4yNjAzIDUuMjQxMzdDNDguMjYwMyA2LjI1ODY2IDQ3LjQzOSA2LjU1ODcgNDYuMjgzMyA2LjU1ODdINDEuOTk0OVYzLjkyMzAyVjMuOTI0MDNaTTQxLjk5NDkgMTAuMjU4MVY3LjQzNzU5SDQ2LjQ3OTNDNDcuODY2NCA3LjQzNzU5IDQ4LjY4NzcgNy44NDE2OCA0OC42ODc3IDguODQ3ODdDNDguNjg3NyA5Ljg1NDA1IDQ3Ljg2NjQgMTAuMjU4MSA0Ni40NzkzIDEwLjI1ODFINDEuOTk0OVpNNTYuMDAxNyAxMS4zNzk1QzU3Ljk3NzcgMTEuMzc5NSA1OS4zODggMTAuNjA0NiA2MC4xNTE3IDkuMzkxMzdMNTkuMjI3MyA4LjkyODY5QzU4LjYwMyAxMC4wMTU3IDU3LjQzNjIgMTAuNDc3NCA1Ni4wMjU5IDEwLjQ3NzRDNTMuNjc5MiAxMC40Nzc0IDUyLjEzMDUgOS4zMjE2NiA1Mi4xMzA1IDcuMDkxMDlDNTIuMTMwNSA0Ljg2MDUxIDUzLjY3OTIgMy43MDQ4MSA1Ni4wMjU5IDMuNzA0ODFDNTcuNDM2MiAzLjcwNDgxIDU4LjU5MTkgNC4xNzg2MSA1OS4yMjczIDUuMjUzNDlMNjAuMTUxNyA0Ljc5MDgxQzU5LjM4OSAzLjU4ODY0IDU3Ljk3ODcgMi44MDI2OCA1Ni4wMzcxIDIuODAyNjhDNTIuOTg1MiAyLjgwMjY4IDUxLjEzNjUgNC40NjY1MiA1MS4xMzY1IDcuMDkxMDlDNTEuMTM2NSA5LjcxNTY1IDUyLjk4NTIgMTEuMzc5NSA1Ni4wMDI3IDExLjM3OTVINTYuMDAxN1pNNjYuMjg2OCAxMS4zNzk1QzY4LjUyOTUgMTEuMzc5NSA3MC4xNDc5IDEwLjQzMTkgNzAuODE3NyA5LjE3MTE0VjYuOTI4NDRINjYuMTcwNlY3LjgzMDU3SDY5Ljg0NThWOC44ODIyMkM2OS4yNDQ3IDEwLjAwMzYgNjcuOTI3NCAxMC40Nzc0IDY2LjMyMDEgMTAuNDc3NEM2My44NDcxIDEwLjQ3NzQgNjIuMjk4NCA5LjMzMjc4IDYyLjI5ODQgNy4wOTEwOUM2Mi4yOTg0IDQuODQ5NCA2My44MzYgMy43MDQ4MSA2Ni4yNTE0IDMuNzA0ODFDNjcuNzE5MyAzLjcwNDgxIDY4Ljc5NDIgNC4xNjc1IDY5LjUyMjUgNS4wODA3NEw3MC4zNjYxIDQuNDkwNzdDNjkuNTU2OSAzLjU0MzE4IDY4LjIyNzQgMi44MDM2OSA2Ni4yNTE0IDIuODAzNjlDNjMuMTU0MSAyLjgwMzY5IDYxLjMwNDQgNC40NTY0MiA2MS4zMDQ0IDcuMDkyMUM2MS4zMDQ0IDkuNzI3NzcgNjMuMTU0MSAxMS4zODA1IDY2LjI4NTggMTEuMzgwNUw2Ni4yODY4IDExLjM3OTVaTTQ1LjcwNTUgMTMuODI2M0g0MC45ODk4VjIxLjkxNzFINDUuNzA1NUM0OC44NDkzIDIxLjkxNzEgNTAuODYwNyAyMC40MjYxIDUwLjg2MDcgMTcuODcyMkM1MC44NjA3IDE1LjMxODQgNDguODQ5MyAxMy44MjYzIDQ1LjcwNTUgMTMuODI2M1pNNDUuNDc0MSAxOS43Njc0SDQzLjgwOTNWMTUuOTc2SDQ1LjQ3NDFDNDcuMDIyOCAxNS45NzYgNDcuOTgyNSAxNi42NDY4IDQ3Ljk4MjUgMTcuODcyMkM0Ny45ODI1IDE5LjA5NzYgNDcuMDIyOCAxOS43Njc0IDQ1LjQ3NDEgMTkuNzY3NFpNNjAuNDA1MyAxNS44NTk4VjEzLjgyNTJINTEuNjQzNlYyMS45MTYxSDYwLjUzMjZWMTkuODgxNUg1NC40MDY1VjE4Ljc2MDJINTkuMjk2VjE2Ljg4ODJINTQuNDA2NVYxNS44NTg4SDYwLjQwNTNWMTUuODU5OFpNNzEuMDAyNSAxOS4zMDQ3QzcxLjAwMjUgMTcuMzg1MyA2OS4wODMxIDE2Ljg2NiA2Ni4zNzg3IDE2LjY0NThDNjUuMDcyNSAxNi41NDE3IDY0LjM0NDEgMTYuNDYwOSA2NC4zNDQxIDE2LjA2NzlDNjQuMzQ0MSAxNS42Mjg1IDY1LjI5MTcgMTUuNTI0NCA2Ni4xMTMgMTUuNTI0NEM2Ny4zMjYzIDE1LjUyNDQgNjguNDAxMiAxNS43Njc5IDY5LjMxNDQgMTYuMzY4TDcwLjY1NSAxNC43MjY0QzY5LjQ4NzIgMTMuOTUyNSA2Ny44MTEyIDEzLjU1ODUgNjYuMTEzIDEzLjU1ODVDNjMuNDg5NSAxMy41NTg1IDYxLjU1ODkgMTQuNTI5NCA2MS41NTg5IDE2LjI5ODNDNjEuNTU4OSAxOC4wNjcyIDYzLjc2NjMgMTguNzEzNyA2Ni4yNTE0IDE4LjkzNEM2Ny43NTM2IDE5LjA2MTIgNjguMjE2MyAxOS4xOTk2IDY4LjIxNjMgMTkuNTkyNkM2OC4yMTYzIDE5Ljk4NTYgNjcuNjQ5NiAyMC4xOTM3IDY2LjQ5MzkgMjAuMTkzN0M2NC45MDk5IDIwLjE5MzcgNjMuNTM0OSAxOS43MTk5IDYyLjYwOTYgMTkuMDI1OUw2MS4yMTA0IDIwLjY0NDNDNjIuNTE2NiAyMS42MjcyIDY0LjM0MzEgMjIuMTgxOCA2Ni40NDY0IDIyLjE4MThDNjkuNDM5NyAyMi4xODE4IDcxLjAwMDUgMjEuMDQ5NCA3MS4wMDA1IDE5LjMwMzdMNzEuMDAyNSAxOS4zMDQ3Wk03NC43Njc2IDEzLjgyNjNINzEuOTQ3MVYyMS45MTcxSDc0Ljc2NzZWMTMuODI2M1pNODYuMTY0IDIwLjQ4MzZWMTcuMTMxN0g4MS4yMTY5VjE4LjkyMjhIODMuNTYzN1YxOS41OTM2QzgzLjAwOSAxOS45NjM0IDgyLjM5NTggMjAuMTAxOCA4MS42MjIgMjAuMTAxOEM3OS44MTg4IDIwLjEwMTggNzguODU5IDE5LjI2OTMgNzguODU5IDE3Ljg3MTJDNzguODU5IDE2LjQ3MyA3OS43ODM0IDE1LjY3NSA4MS41OTg4IDE1LjY3NUM4Mi41Njk2IDE1LjY3NSA4My4yMDUgMTUuOTA2MyA4My45MTAyIDE2LjQ3Mkw4NS44NzUxIDE1LjAwNDJDODQuOTg1MSAxNC4yMDYxIDgzLjUyODMgMTMuNTU5NiA4MS41MDU4IDEzLjU1OTZDNzguMTE5NiAxMy41NTk2IDc2LjAwNDIgMTUuMDk3MSA3Ni4wMDQyIDE3Ljg3MTJDNzYuMDA0MiAyMC42NDUzIDc4LjExOTYgMjIuMTgyOCA4MS41MDU4IDIyLjE4MjhDODMuNjMyNCAyMi4xODI4IDg1LjIzOTYgMjEuNTQ3NCA4Ni4xNjQgMjAuNDgzNlpNOTcuMzg0NiAyMS45MTcxVjEzLjgyNjNIOTQuNjU1OVYxOC4yMTg3TDkwLjQ4MzcgMTMuODI2M0g4Ny41MDE1VjIxLjkxNzFIOTAuMjE4VjE3LjA3NDFMOTQuOTEwNSAyMS45MTcxSDk3LjM4NDZaTTQ1LjQxNjYgMjguMzQyMkM0My41MDkzIDI4LjE5MTcgNDEuOTgzOCAyNy45ODM1IDQxLjk4MzggMjYuOTc4NEM0MS45ODM4IDI1LjkxNTYgNDMuNjcxOSAyNS41MTA1IDQ1LjExNjUgMjUuNTIxNkM0Ni40NjgyIDI1LjUzMzggNDcuNjU5MyAyNS45Mzc4IDQ4LjQ0NTIgMjYuNzEyN0w0OS4yMDc5IDI2LjA2NTFDNDguMjcxNSAyNS4yMzI3IDQ2LjgyNjggMjQuNjIwNSA0NS4wNzAxIDI0LjYyMDVDNDIuOTA4MiAyNC42MjA1IDQwLjk4OTggMjUuNDg3MyA0MC45ODk4IDI3LjAxMjdDNDAuOTg5OCAyOC41MzgyIDQzLjA1ODcgMjkuMDgxNyA0NS4yMjA2IDI5LjI2NjVDNDcuNDA0NyAyOS40NTE0IDQ4LjU5NTcgMjkuNjkzOSA0OC41OTU3IDMwLjY3NjhDNDguNTk1NyAzMS42NTk4IDQ3LjQ1MTIgMzIuMjk1MiA0NS40OTg0IDMyLjI5NTJDNDMuODggMzIuMjk1MiA0Mi41NzM4IDMxLjg0NDYgNDEuMzk0OSAzMC44MDQxTDQwLjcxMyAzMS41MzI1QzQxLjk3MjcgMzIuNjQyNyA0My42NzE5IDMzLjE5NzMgNDUuNDQwOCAzMy4xOTczQzQ4LjA3NjUgMzMuMTk3MyA0OS41OTA4IDMyLjA5OTIgNDkuNTkwOCAzMC42MDgxQzQ5LjU5MDggMjkuMDEzIDQ3Ljg4MDUgMjguNTM5MiA0NS40MTc2IDI4LjM0MjJINDUuNDE2NlpNNTQuNDc2MyAzMi4zNDE3QzUzLjc4MjIgMzIuMzQxNyA1My4xOTMzIDMxLjk5NTEgNTMuMTkzMyAzMS4yMjAzVjI3LjQ4NjVINTYuMDk0NlYyNi42NTQxSDUzLjE5MzNWMjUuMTg2Mkg1Mi4yNDU3VjI2LjY1NDFINTAuOTczOFYyNy40ODY1SDUyLjI0NTdWMzEuMzU4N0M1Mi4yNDU3IDMyLjU4NDEgNTMuMTgyMiAzMy4xODUyIDU0LjMxNDYgMzMuMTg1MkM1NS4wMTk4IDMzLjE4NTIgNTUuNjQ0MSAzMi45NDI3IDU2LjE0MTEgMzIuNTk2Mkw1NS44MDU3IDMxLjkxNDNDNTUuMzg5NSAzMi4xNTY4IDU0Ljk3MzMgMzIuMzQxNyA1NC40NzYzIDMyLjM0MTdaTTYzLjk4NzUgMzAuNjA4MUM2My40MDk3IDMxLjc3NTkgNjIuMzkyNCAzMi4zNDE3IDYxLjE2NyAzMi4zNDE3QzU5Ljc0NTYgMzIuMzQxNyA1OS4wNDA1IDMxLjU2NzggNTkuMDQwNSAzMC4xNDU0VjI2LjY1NTFINTguMDkyOVYzMC4yMTUxQzU4LjA5MjkgMzEuOTM3NiA1OS4wMjkzIDMzLjE4NTIgNjAuOTgyMSAzMy4xODUyQzYyLjMzNDggMzMuMTg1MiA2My4zOTg2IDMyLjU5NjIgNjMuOTg3NSAzMS42NDc2VjMyLjk1MzlINjQuOTM1MVYyNi42NTQxSDYzLjk4NzVWMzAuNjA3MVYzMC42MDgxWk03My44NTY0IDI3Ljg2OTRDNzMuMjc4NiAyNi45OTA1IDcyLjIwMzcgMjYuNDI0OCA3MC44MTY2IDI2LjQyNDhDNjguNzEzNCAyNi40MjQ4IDY3LjM5NSAyNy43Nzc1IDY3LjM5NSAyOS44MTFDNjcuMzk1IDMxLjg0NDYgNjguNzEyMyAzMy4xODYyIDcwLjgxNjYgMzMuMTg2MkM3Mi4yMDM3IDMzLjE4NjIgNzMuMjc4NiAzMi42MjA1IDczLjg1NjQgMzEuNzQxNlYzMi45NTQ5SDc0LjgwNFYyNC40MDEzSDczLjg1NjRWMjcuODY5NFpNNzMuODU2NCAzMC44MDUxQzczLjIwODkgMzEuOTI2NSA3Mi4yMjY5IDMyLjM0MjcgNzEuMDU5MSAzMi4zNDI3QzY5LjMyNTYgMzIuMzQyNyA2OC4zNTQ3IDMxLjQyOTQgNjguMzU0NyAyOS44MTFDNjguMzU0NyAyOC4xOTI3IDY5LjMyNTYgMjcuMjY4MyA3MS4wNTkxIDI3LjI2ODNDNzIuMjI2OSAyNy4yNjgzIDczLjIwODkgMjcuNjg0NSA3My44NTY0IDI4LjgwNTlWMzAuODA1MVpNNzguMjQ2OCAyNC40NTg5Qzc3Ljg2NSAyNC40NTg5IDc3LjU3NjEgMjQuNzI0NiA3Ny41NzYxIDI1LjA3MTFDNzcuNTc2MSAyNS40MTc2IDc3Ljg2NSAyNS42ODQzIDc4LjI0NjggMjUuNjg0M0M3OC42Mjg3IDI1LjY4NDMgNzguOTE3NiAyNS40MDY1IDc4LjkxNzYgMjUuMDcxMUM3OC45MTc2IDI0LjczNTcgNzguNjI4NyAyNC40NTg5IDc4LjI0NjggMjQuNDU4OVpNNzcuNzcyIDMyLjk1NDlINzguNzE5NlYyNi42NTUxSDc3Ljc3MlYzMi45NTQ5Wk04NS4wNDE2IDI2LjQxMjZDODIuNjM3MyAyNi40MTI2IDgxLjIxNTkgMjcuNzMgODEuMjE1OSAyOS44MTFDODEuMjE1OSAzMS44OTIxIDgyLjYzODMgMzMuMTk3MyA4NS4wNDE2IDMzLjE5NzNDODcuNDQ0OSAzMy4xOTczIDg4Ljg2NzMgMzEuODkxMSA4OC44NjczIDI5LjgxMUM4OC44NjczIDI3LjczMSA4Ny40NDYgMjYuNDEyNiA4NS4wNDE2IDI2LjQxMjZaTTg1LjA0MTYgMzIuMzUzOEM4My40IDMyLjM1MzggODIuMTc1NiAzMS41MTAyIDgyLjE3NTYgMjkuODExQzgyLjE3NTYgMjguMTExOCA4My40MDEgMjcuMjU2MiA4NS4wNDE2IDI3LjI1NjJDODYuNjgyMiAyNy4yNTYyIDg3LjkwNzYgMjguMDk5NyA4Ny45MDc2IDI5LjgxMUM4Ny45MDc2IDMxLjUyMjQgODYuNjgyMiAzMi4zNTM4IDg1LjA0MTYgMzIuMzUzOFpNOTQuMzc5MSAyOS4zMDE5QzkzLjAwMzIgMjkuMTk3OCA5MS44NzA3IDI5LjA0NzMgOTEuODcwNyAyOC4yNjE0QzkxLjg3MDcgMjcuNDE3OCA5My4xNzcgMjcuMTg2NSA5NC4xMzY3IDI3LjE5ODZDOTUuMzA0NSAyNy4yMDk3IDk2LjE0OCAyNy42MTQ4IDk2LjczNyAyOC4xMjNMOTcuMzM4MSAyNy40ODc1Qzk2LjY0NTEgMjYuOTIwOCA5NS40NTQgMjYuNDEyNiA5NC4xODIxIDI2LjQxMjZDOTIuMzIxMyAyNi40MTI2IDkwLjkzNDMgMjcuMDgzNCA5MC45MzQzIDI4LjMyQzkwLjkzNDMgMjkuNTU2NSA5Mi41MTczIDI5Ljk3MjcgOTQuMTgyMSAzMC4xMTExQzk1Ljc4ODQgMzAuMjQ5NSA5Ni43MjQ5IDMwLjQ1NzYgOTYuNzI0OSAzMS4yNDM1Qzk2LjcyNDkgMzIuMDI5NSA5NS42OTY1IDMyLjQxMTQgOTQuMzkwMiAzMi40MTE0QzkzLjA4NCAzMi40MTE0IDkyLjExMzIgMzEuOTcxOSA5MS4yOTI5IDMxLjI3ODlMOTAuNjkxOCAzMS44NDQ2QzkxLjY2MjYgMzIuNzAwMyA5Mi45MjI0IDMzLjE5NzMgOTQuMzY3IDMzLjE5NzNDOTYuNTE2OCAzMy4xOTczIDk3LjY2MTQgMzIuMjg0MSA5Ny42NjE0IDMxLjE1MTZDOTcuNjYxNCAyOS45MjYyIDk2LjI3NDMgMjkuNDUyNCA5NC4zNzgxIDI5LjMwMTlIOTQuMzc5MVoiIGZpbGw9IiMxQTFBMUEiLz4KPC9nPgo8ZGVmcz4KPGNsaXBQYXRoIGlkPSJjbGlwMF8yMTJfMzcxIj4KPHJlY3Qgd2lkdGg9Ijk3LjY2MTQiIGhlaWdodD0iMzYiIGZpbGw9IndoaXRlIi8+CjwvY2xpcFBhdGg+CjwvZGVmcz4KPC9zdmc+Cg==" width="98" height="36" alt="BCG Design Studios"/>
+</header>
+<nav class="page-tabs" id="pageTabs" aria-label="Dashboard and project pages"></nav>
+<main>
+  <section class="hero" id="top" data-dashboard-section>
+   <div><div class="kicker">GC INTERNAL CREATIVE · PORTFOLIO</div><h1>Creative Work<br><em>Blueprint</em> <span class="hero-year">2026–2027</span></h1></div>
+   <div class="hero-side">Six internal initiatives, tracked from planning through delivery.
+    <div class="meta"><span>BASELINE · 23 NOV 2026</span><span id="syncLabel">LOCAL WORKSPACE</span></div>
+   </div>
+  </section>
+  <section class="stats" id="stats" aria-label="Portfolio metrics" data-dashboard-section></section>
+  <section class="section" id="timeline" data-dashboard-section>
+   <div class="section-head"><div><div class="kicker">01 / DELIVERY PLAN</div><h2>Delivery timeline</h2></div></div>
+   <div id="timelineContents"></div>
+  </section>
+  <section class="section" id="portfolio" data-dashboard-section>
+   <div class="section-head"><div><div class="kicker">02 / PORTFOLIO OVERVIEW</div><h2>Projects by priority</h2></div><div class="index-tools"><button class="pill active" data-filter="all">All</button><button class="pill" data-filter="soon">Next 30 days</button><input class="searchbox" id="projectSearch" placeholder="Search initiatives" aria-label="Search projects"></div></div>
+   <div id="portfolioRows"></div>
+  </section>
+  <section class="project-detail" id="detail" aria-live="polite" hidden></section>
+  <footer class="datadisclaimer"><span><strong>Planning baseline</strong> · Milestones are measured against defined delivery outcomes.</span><span>Standalone HTML · Changes saved in this browser only · Export Excel for review · Export JSON to back up edits.</span></footer>
+</main>
+<div class="bottomline"><span>DS / GC INTERNAL CREATIVE · PROJECT BLUEPRINT &nbsp; · &nbsp; <b>2026—27</b></span><span id="footerStatus"></span></div>
+<div class="overlay" id="overviewOverlay" role="dialog" aria-modal="true" aria-label="Project overview" hidden>
+ <div class="overlay-head"><div><div class="kicker">PROJECT NAVIGATOR / OVERVIEW</div><h2>Project overview</h2></div><button class="close-button" data-close="overview" aria-label="Close overview">×</button></div>
+ <div class="navigator" id="navigator"></div>
+</div>
+<aside class="notes" id="notesPanel" aria-label="Dashboard notes" hidden>
+ <button class="close-button" data-close="notes" aria-label="Close notes" style="float:right">×</button>
+ <div class="kicker" style="margin-top:11px">PORTFOLIO NOTES</div><h2>Planning notes</h2>
+ <div class="note-group"><div class="kicker">MILESTONE LOGIC</div><p>Every milestone has an acceptance criterion: the tangible output required to call it complete. Add, edit, reorder or remove project milestones. Changes to task order, status, due date, assignee and evidence are saved locally.</p></div>
+ <div class="note-group"><div class="kicker">STATUS</div><p><strong>Complete</strong> is recorded delivery. <strong>In Progress</strong> indicates active work. <strong>Planned</strong> and <strong>To Confirm</strong> are not counted as completed. Proposed dates do not imply prior approval.</p></div>
+ <div class="note-group"><div class="kicker">WORKSPACE</div><p>Edits persist in local browser storage where supported. They do not sync across colleagues. Export Excel for readable reporting, or Export JSON to save and restore editable Dashboard data. The Excel workbook is a snapshot; editing it does not update this Dashboard. A shared database is required for simultaneous team editing.</p></div>
+ <div class="note-group"><div class="kicker">TIMING ASSUMPTIONS</div><p>Business Storytelling: Script V1.0 by end-December and fuller pilot mid-February. PPT Toolbar January launch depends on budget, IT and vendor decisions. All dates are editable.</p></div>
+ <button class="purple" id="notesExcelExport">Export Excel (.xlsx)</button>
+ <button class="tool strong" id="notesExport">Export JSON backup</button>
+ <button class="tool strong" id="notesImport">Import data</button>
+ <button class="tool" id="resetBtn" style="display:block;margin-top:25px;color:var(--ink-3)">Restore baseline</button>
+</aside>
+<div class="toast" id="toast" role="status" hidden></div>
+<input type="file" accept="application/json,.json" id="fileImport" hidden>
+<script id="initialData" type="application/json">{"schema":2,"label":"GC Creative Product Roadmap","baselineMonth":"2026-11","projects":[{"id":"GCA-01","workstream":"GCA Governance","name":"AI Skills Governance","type":"Governance initiative","owner":"Celestia","stage":"Governance Design","health":"Not assessed","next":"Workflow Proposal","outcome":"Design and validate a manageable lifecycle for internal AI skills/plugins: classification, versioning, storage, notification, ownership and maintenance.","baseline":"CURRENT Kick-off complete. Current focus is defining the workflow and structure; existing assets and access rules need mapping before process is fixed.","milestones":[{"id":"GCA-01-01","stage":"Governance Design","name":"Workflow Proposal","acceptance":"Sketch the end-to-end lifecycle: propose, review, approve, publish, update, archive; identify roles and decision points.","status":"In Progress","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Framework design precedes operational rollout.","due":"2026-11-25","assignee":""},{"id":"GCA-01-02","stage":"Governance Design","name":"Inventory Classification","acceptance":"Inventory existing skills/plugins and define which are shareable, restricted or not ready.","status":"In Progress","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Access criteria and review owners need to be established.","due":"2026-11-25","assignee":""},{"id":"GCA-01-03","stage":"Governance Design","name":"Versioning Model","acceptance":"Specify version naming, history, ownership, change logs, rollback and deprecation conventions.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"How iteration works, not just a catalogue of versions.","due":"2026-11-27","assignee":""},{"id":"GCA-01-04","stage":"Governance Design","name":"Storage Model","acceptance":"Define canonical locations, permissions, approved/current versions and archive structure.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Location and access tied to classification.","due":"2026-11-28","assignee":""},{"id":"GCA-01-05","stage":"Governance Design","name":"Update Notification","acceptance":"Design how changes, releases and breaking updates are communicated to users.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Who is informed, when, and through which channel.","due":"2026-11-29","assignee":""},{"id":"GCA-01-06","stage":"Governance Design","name":"Maintenance Model","acceptance":"Agree owners, review intervals, defect reporting and retirement criteria.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Sustainable workload and accountability.","due":"2026-11-30","assignee":""},{"id":"GCA-01-07","stage":"Framework Approval","name":"Draft Governance Framework","acceptance":"Compile policy proposal, lifecycle diagram, rules and templates for review.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Design package ready for decision.","due":"2026-12-02","assignee":""},{"id":"GCA-01-08","stage":"Framework Approval","name":"Pilot Approval","acceptance":"Select a suitable pilot scope and secure agreement on trial criteria.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Time-bound pilot with measurable feedback.","due":"2026-12-03","assignee":""},{"id":"GCA-01-09","stage":"Pilot","name":"Workflow Pilot","acceptance":"Run a real skill through proposal, approval, version update, publication and notification.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Observed process and evidence of friction.","due":"2026-12-05","assignee":""},{"id":"GCA-01-10","stage":"Iteration","name":"Framework Refinement","acceptance":"Revise rules and structure based on pilot feedback and exceptions.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Updated governance model and outstanding decisions.","due":"2026-12-07","assignee":""},{"id":"GCA-01-11","stage":"Finalisation","name":"Governance Sign-off","acceptance":"Confirm final governance structure, named owners, repository approach and operating cadence.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Approved playbook ready for ongoing use.","due":"2026-12-08","assignee":""}],"target":"2026-12-08","targetLabel":"Pilot-validated governance framework","planNote":"Fifteen-day framework target. This is a governance design and pilot, not a full platform rollout.","scope":"Governance framework","start":"2026-11-23","targetType":"Proposed","gates":[{"name":"Pilot-validated governance framework","due":"2026-12-08"}],"priority":1,"owners":["Celestia"]},{"id":"CO-02","workstream":"Creative Operations","name":"Creative Tool Exploration","type":"Tool exploration","owner":"Crystal / Rain","stage":"Test Planning","health":"Not assessed","next":"PPT Test Cases","outcome":"Evaluate new creative tools through realistic PPT test cases and capture practical recommendations, team learning and reusable skill opportunities.","baseline":"CURRENT Kick-off complete. PPT is the initial testing use case; test-case scope and evaluation approach are being organised.","milestones":[{"id":"CO-02-01","stage":"Test Planning","name":"PPT Test Cases","acceptance":"Define representative presentation tasks, expected outputs, constraints and evaluation criteria.","status":"In Progress","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"PPT is the first use case, not the permanent name of the initiative.","due":"2026-11-27","assignee":""},{"id":"CO-02-02","stage":"Test Planning","name":"Testing Assignment","acceptance":"Allocate cases, tools and reviewers across the team with a common recording template.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Comparable results, not uncontrolled demonstrations.","due":"2026-11-30","assignee":""},{"id":"CO-02-03","stage":"Testing","name":"Practical Testing","acceptance":"Run assigned cases on shortlisted tools and capture outputs, time spent and limitations.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Include failures and manual touch-ups.","due":"2026-12-09","assignee":""},{"id":"CO-02-04","stage":"Evaluation","name":"Quality Assessment","acceptance":"Assess quality, consistency, fidelity, efficiency, failure modes and suitability by use case.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Consolidated test evidence and comparison.","due":"2026-12-15","assignee":""},{"id":"CO-02-05","stage":"Opportunity Mapping","name":"Reuse Opportunities","acceptance":"Identify which tasks merit reuse via tooling, alternative approaches, custom skills or internal guidance.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Do not assume all gaps require software development.","due":"2026-12-18","assignee":""},{"id":"CO-02-06","stage":"Team Knowledge","name":"Team Sharing","acceptance":"Share what works, what fails and the conditions under which each approach should be used.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Recorded findings and guidance for the team.","due":"2026-12-21","assignee":""},{"id":"CO-02-07","stage":"Recommendation","name":"Next-step Decision","acceptance":"Prioritise follow-up use cases, potential skill development and any further validation.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Agreed actions, owners and evidence gaps.","due":"2026-12-23","assignee":""}],"target":"2026-12-23","targetLabel":"Test findings and team sharing","planNote":"One-month exploration. Initial test cases focus on PPT, but the outcome could be reusable skills or guidance.","scope":"Tool exploration","start":"2026-11-23","targetType":"Proposed","gates":[{"name":"Test findings and team sharing","due":"2026-12-23"}],"priority":2,"owners":["Crystal","Rain"]},{"id":"CO-01","workstream":"Creative Operations","name":"Business Storytelling Studio","type":"Product","owner":"Celestia / Gavin / Haijing / Monni / Ashley Lin / Ruobin","stage":"Cycle 1 · Script Initial","health":"Not assessed","next":"Brief Configuration","outcome":"turn CT briefs and source materials into structured narratives, editable scripts, approved versions and visual storyboards.","baseline":"Monia-led brief survey + CT self-correction; AI selects across multiple 3×3 narratives; template covers structure and output; Script V1.0 hands off to Cycle 2.","milestones":[{"id":"CO-01-01","stage":"Foundation","name":"Playbook Baseline","acceptance":"Existing draft storytelling playbook documented and available as a reference for product requirements.","status":"Complete","targetMonth":null,"lead":"DS","evidence":null,"dependency":null,"updated":null,"notes":"Content reference available; product rules still need to be specified and implemented.","due":"2026-11-15","assignee":""},{"id":"CO-01-02","stage":"Cycle 1 · Script Initial","name":"Brief Configuration","acceptance":"CT completes a configurable video survey covering audience, objectives, duration, key messages and intended structure.","status":"To Confirm","targetMonth":null,"lead":"Monia / CT","evidence":null,"dependency":null,"updated":null,"notes":"Intake survey; editable video brief.","due":"2026-11-30","assignee":""},{"id":"CO-01-03","stage":"Cycle 1 · Script Initial","name":"Brief Diagnostics","acceptance":"AI flags brief conflicts (e.g., duration vs content volume); CT can revise messages, duration or structure before submitting.","status":"To Confirm","targetMonth":null,"lead":"Monia / CT","evidence":null,"dependency":null,"updated":null,"notes":"Diagnostic feedback with revised brief history.","due":"2026-12-04","assignee":""},{"id":"CO-01-04","stage":"Cycle 1 · Script Initial","name":"Material Baseline","acceptance":"Production Project captures CT source material and DS additions, including a proposed PPT-plugin entry point.","status":"To Confirm","targetMonth":null,"lead":"CT / DS","evidence":null,"dependency":null,"updated":null,"notes":"Traceable source-material set linked to the production project.","due":"2026-12-08","assignee":""},{"id":"CO-01-05","stage":"Cycle 1 · Script Initial","name":"Narrative Recommendation","acceptance":"AI evaluates the brief and materials, then chooses suitable structures from multiple 3×3 storytelling approaches.","status":"To Confirm","targetMonth":null,"lead":"DS","evidence":null,"dependency":null,"updated":null,"notes":"2–3 differentiated story directions with selection rationale.","due":"2026-12-12","assignee":""},{"id":"CO-01-06","stage":"Cycle 1 · Script Initial","name":"Template Library","acceptance":"Narrative structures and script/storyboard presentation templates can be selected independently or together.","status":"To Confirm","targetMonth":null,"lead":"DS","evidence":null,"dependency":null,"updated":null,"notes":"Reusable structure catalogue plus script/storyboard templates.","due":"2026-12-16","assignee":""},{"id":"CO-01-07","stage":"Cycle 1 · Script Initial","name":"Script Generation","acceptance":"Generate 2–3 script drafts covering Scene, Voiceover, Visuals/UI description and On-screen Titles.","status":"To Confirm","targetMonth":null,"lead":"DS","evidence":null,"dependency":null,"updated":null,"notes":"Editable, scene-based draft scripts with production recommendations.","due":"2026-12-22","assignee":""},{"id":"CO-01-08","stage":"Cycle 1 · Script Initial","name":"Creative Refinement","acceptance":"DS can switch templates, redirect AI suggestions and manually edit a proposal with Undo and backup.","status":"To Confirm","targetMonth":null,"lead":"DS","evidence":null,"dependency":null,"updated":null,"notes":"Tested review and editing experience.","due":"2026-12-27","assignee":""},{"id":"CO-01-09","stage":"Cycle 1 · Script Initial","name":"Script Versioning","acceptance":"Save and retrieve script history, distinguish draft iterations and prepare a shareable version for CT.","status":"To Confirm","targetMonth":null,"lead":"DS","evidence":null,"dependency":null,"updated":null,"notes":"Version log, recoverable snapshots and controlled sharing.","due":"2026-12-29","assignee":""},{"id":"CO-01-10","stage":"Cycle 1 · Script Initial","name":"Script V1.0 Gate","acceptance":"DS confirms Script V1.0, preserving its source references and a stable handover package.","status":"To Confirm","targetMonth":null,"lead":"DS","evidence":null,"dependency":null,"updated":null,"notes":"Saved Script V1.0 ready for Storyboard / Visual Production.","due":"2026-12-31","assignee":""},{"id":"CO-01-11","stage":"Cycle 2 · Visual Production","name":"Storyboard Builder","acceptance":"Convert approved Script V1.0 into scene-level visual planning while retaining VO and screen-text alignment.","status":"To Confirm","targetMonth":null,"lead":"DS","evidence":null,"dependency":null,"updated":null,"notes":"Editable storyboard connected to Script V1.0.","due":"2027-01-15","assignee":""},{"id":"CO-01-12","stage":"Cycle 2 · Visual Production","name":"Figma Asset Mapping","acceptance":"Test sourcing reusable design assets from Figma and associating them with storyboard scenes.","status":"To Confirm","targetMonth":null,"lead":"DS","evidence":null,"dependency":null,"updated":null,"notes":"Figma source-to-scene mapping proof of concept.","due":"2027-01-25","assignee":""},{"id":"CO-01-13","stage":"Cycle 2 · Visual Production","name":"Interactive HTML Output","acceptance":"Prototype storyboard or visual-scene output as HTML; scope interactions and integration limits during testing.","status":"To Confirm","targetMonth":null,"lead":"DS","evidence":null,"dependency":null,"updated":null,"notes":"Demonstrable HTML output based on approved story assets.","due":"2027-02-05","assignee":""},{"id":"CO-01-14","stage":"Validation","name":"Production Pilot","acceptance":"Run a complete real-use-case pilot and assess output quality, edit effort, version reliability and handover.","status":"To Confirm","targetMonth":null,"lead":"Project team","evidence":null,"dependency":null,"updated":null,"notes":"Pilot evidence and prioritised release backlog.","due":"2027-02-15","assignee":""}],"target":"2027-02-15","targetLabel":"Full production pilot · Script V1.0 by 31 Dec","planNote":"December gate: Script V1.0; February gate: complete storyboard/HTML pilot. Dates are proposed planning targets.","scope":"Production product","start":"2026-11-02","targetType":"Proposed","gates":[{"name":"Script V1.0","due":"2026-12-31"},{"name":"Full product pilot","due":"2027-02-15"}],"priority":3,"owners":["Celestia","Gavin","Haijing","Monni","Ashley Lin","Ruobin"]},{"id":"BE-01","workstream":"Business Enablement","name":"GC PPT Toolbar","type":"Internal tool","owner":"Celestia / Haijing / Lijin","stage":"Assessment","health":"Not assessed","next":"Product Concept","outcome":"Turn the initial toolbar brief into a funded, specified, technically aligned product that can be tested and launched for GC users.","baseline":"CURRENT Kick-off and initial brief completed; current work is assessing scope, needs and options before concept development.","milestones":[{"id":"BE-01-01","stage":"Brief Baseline","name":"Initial Brief","acceptance":"Record the request, user context, intended business benefit and initial expectations.","status":"Complete","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Brief exists following kick-off.","due":"2026-11-19","assignee":""},{"id":"BE-01-02","stage":"Assessment","name":"Needs Assessment","acceptance":"Clarify actual user pain points, target functions, scope assumptions and value of the toolbar.","status":"In Progress","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Current stage.","due":"2026-11-30","assignee":""},{"id":"BE-01-03","stage":"Concept","name":"Product Concept","acceptance":"Define the proposed user experience, key capabilities and demonstrable concept for stakeholder discussion.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Concept comes before budget approval.","due":"2026-12-07","assignee":""},{"id":"BE-01-04","stage":"Funding","name":"Budget Proposal","acceptance":"Submit the concept, estimated investment, expected value and project assumptions for senior approval.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Do not treat funding as secured.","due":"2026-12-11","assignee":""},{"id":"BE-01-05","stage":"Funding","name":"Budget Decision","acceptance":"Obtain a documented funding decision and agree any scope constraints.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Formal go/no-go gate.","due":"2026-12-16","assignee":""},{"id":"BE-01-06","stage":"Specification","name":"Detailed Requirements","acceptance":"Translate the funded concept into use cases, interface behaviour, operational needs and acceptance criteria.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Detailed design follows budget decision.","due":"2026-12-21","assignee":""},{"id":"BE-01-07","stage":"Technical Alignment","name":"Local IT Consultation","acceptance":"Align system access, deployment, security and technical constraints with local IT.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"IT consultation may inform revisions.","due":"2026-12-24","assignee":""},{"id":"BE-01-08","stage":"Technical Alignment","name":"Vendor Alignment","acceptance":"Confirm vendor implementation scope, responsibilities, dependencies and delivery approach.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Coordinate with local IT.","due":"2026-12-28","assignee":""},{"id":"BE-01-09","stage":"Implementation","name":"Product Build","acceptance":"Deliver the agreed toolbar capabilities and testable internal build.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Only against approved scope.","due":"2027-01-15","assignee":""},{"id":"BE-01-10","stage":"Quality Review","name":"QA / QC","acceptance":"Verify functionality, quality, user experience, deployment readiness and bug resolution.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Retest priority issues.","due":"2027-01-22","assignee":""},{"id":"BE-01-11","stage":"Launch","name":"Launch Readiness","acceptance":"Agree release process, distribution, user guidance, support route and communications.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Launch checklist signed off.","due":"2027-01-27","assignee":""},{"id":"BE-01-12","stage":"Launch","name":"Release","acceptance":"Launch toolbar and capture early usage feedback for the next iteration.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Record release version and ownership.","due":"2027-01-29","assignee":""}],"target":"2027-01-29","targetLabel":"Conditional launch · subject to funding and IT","planNote":"January launch is conditional on budget sign-off, IT review and vendor mobilisation.","scope":"Internal enablement","start":"2026-11-12","targetType":"Proposed","gates":[{"name":"Conditional launch · subject to funding and IT","due":"2027-01-29"}],"priority":4,"owners":["Celestia","Haijing","Lijin"]},{"id":"CI-01","workstream":"Creative Innovation","name":"Future World","type":"Creative product","owner":"Haijing / Neha / Celestia","stage":"Experience Design","health":"Not assessed","next":"Environment Concept","outcome":"Create a compelling interactive future-world experience through environment design, scene-based interaction and an HTML prototype; add AR selectively where it serves the scenario.","baseline":"CURRENT Kick-off complete. Technical implementation and XR feasibility scan conducted; external experience references explored; a lead use case selected.","milestones":[{"id":"CI-01-01","stage":"Discovery Baseline","name":"Technical Feasibility Scan","acceptance":"Document available technical routes, implementation constraints and XR / AR feasibility findings.","status":"Complete","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Technical scan already conducted; no repeat feasibility gate.","due":"2026-11-15","assignee":""},{"id":"CI-01-02","stage":"Discovery Baseline","name":"Experience References","acceptance":"Capture useful external experience concepts and references for the selected use case.","status":"Complete","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Reference exploration completed at initial level.","due":"2026-11-18","assignee":""},{"id":"CI-01-03","stage":"Use Case Definition","name":"Lead Use Case","acceptance":"Agree the first user scenario, experience objective and prototype boundaries.","status":"Complete","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"First use case outlined after kick-off; details can evolve.","due":"2026-11-20","assignee":""},{"id":"CI-01-04","stage":"Experience Design","name":"Environment Concept","acceptance":"Define the setting, atmosphere, spatial logic and overall journey for the chosen future world.","status":"In Progress","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Current design direction; mark Complete only once concept agreed.","due":"2026-12-06","assignee":""},{"id":"CI-01-05","stage":"Experience Design","name":"Interaction Design","acceptance":"Specify user actions, transitions, navigation, feedback and interaction rules.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Interaction behaviour to inform prototype.","due":"2026-12-14","assignee":""},{"id":"CI-01-06","stage":"Experience Design","name":"Scene Design","acceptance":"Create the scene sequence, scene states and assets needed for the experience.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Includes visual and spatial decisions.","due":"2026-12-20","assignee":""},{"id":"CI-01-07","stage":"HTML Prototype","name":"Working HTML Prototype","acceptance":"Build a navigable, testable implementation of the lead use case.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Scope based on agreed scene and interaction specs.","due":"2027-01-11","assignee":""},{"id":"CI-01-08","stage":"Selective AR","name":"AR Touchpoints","acceptance":"Integrate AR only where needed in the approved concept; document fallbacks and dependencies.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"This is implementation, NOT another XR feasibility study.","due":"2027-01-20","assignee":""},{"id":"CI-01-09","stage":"Quality Review","name":"QA / QC","acceptance":"Test functionality, interaction quality, experience consistency, performance and supported devices.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Keep defect list and test evidence.","due":"2027-01-26","assignee":""},{"id":"CI-01-10","stage":"Showcase","name":"Demonstrator","acceptance":"Package a stable demo and concise explanation of the concept, technology and next steps.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Showcase-ready experience.","due":"2027-01-31","assignee":""}],"target":"2027-01-31","targetLabel":"Interactive showcase prototype","planNote":"The feasibility scan is already complete. AR appears only where the selected experience needs it.","scope":"Creative prototype","start":"2026-11-10","targetType":"Proposed","gates":[{"name":"Interactive showcase prototype","due":"2027-01-31"}],"priority":5,"owners":["Haijing","Neha","Celestia"]},{"id":"IR-01","workstream":"Industry Research","name":"Experience Design in the Age of AI","type":"Research programme","owner":"Celestia / Haijing","stage":"Research Planning","health":"Not assessed","next":"Research Plan","outcome":"Validate how AI changes experience-design skills and roles across industries, then publish evidence-based implications for capability development and organisational change.","baseline":"CURRENT Preliminary research and a working deck already completed; a full research plan is the next stage.","milestones":[{"id":"IR-01-01","stage":"Preliminary Research","name":"Research Baseline","acceptance":"Consolidate the existing preliminary findings, working questions and research pillars.","status":"Complete","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Current draft research deck exists.","due":"2026-11-10","assignee":""},{"id":"IR-01-02","stage":"Research Planning","name":"Research Plan","acceptance":"Agree hypotheses, industry coverage, recruitment approach, sample logic, methods and evidence standards.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Includes cross-industry design; do not assume sample sizes.","due":"2026-12-18","assignee":""},{"id":"IR-01-03","stage":"Stakeholder Liaison","name":"Internal Research Alignment","acceptance":"Engage relevant DS teams and leadership on scope, participation and intended application.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Parallel thread; not restricted to the final review.","due":"2026-12-21","assignee":""},{"id":"IR-01-04","stage":"Recruitment","name":"Recruitment Plan","acceptance":"Identify relevant organisations and participant profiles for each industry.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Agreed candidate pool and outreach approach.","due":"2027-01-15","assignee":""},{"id":"IR-01-05","stage":"Recruitment","name":"Participant Screening","acceptance":"Apply screening criteria and confirm suitable participants.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Screening rules and selected sample.","due":"2027-01-29","assignee":""},{"id":"IR-01-06","stage":"Fieldwork","name":"Fieldwork Delivery","acceptance":"Conduct research interactions and collect evidence consistently across selected industries.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Research log and validated evidence files.","due":"2027-04-16","assignee":""},{"id":"IR-01-07","stage":"Analysis","name":"Cross-industry Synthesis","acceptance":"Map capability shifts, emerging roles, development gaps and organisation implications by industry.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Evidence-backed comparative findings.","due":"2027-05-14","assignee":""},{"id":"IR-01-08","stage":"Content Development","name":"Research Narrative","acceptance":"Develop report storyline, core exhibits, findings and recommendations.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Publishable content draft.","due":"2027-05-28","assignee":""},{"id":"IR-01-09","stage":"Internal Review","name":"DS Leadership Review","acceptance":"Review the substantive draft with relevant DS leadership and contributors.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Comments consolidated and resolved.","due":"2027-06-07","assignee":""},{"id":"IR-01-10","stage":"Content Approval","name":"Marketing Review","acceptance":"Route external-facing material through internal marketing/content approval before release.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Approval gate; no public release before clearance.","due":"2027-06-18","assignee":""},{"id":"IR-01-11","stage":"Publication Planning","name":"Channel Plan","acceptance":"Decide audience, formats, publication channels and release sequence.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Media mix may include report, LinkedIn, presentation or other approved outlets.","due":"2027-06-22","assignee":""},{"id":"IR-01-12","stage":"Publication","name":"Multi-channel Release","acceptance":"Publish approved content and capture distribution and follow-up actions.","status":"Planned","targetMonth":null,"lead":null,"evidence":null,"dependency":null,"updated":null,"notes":"Links and publication record.","due":"2027-06-30","assignee":""}],"target":"2027-06-30","targetLabel":"Multi-channel publication","planNote":"Cross-industry fieldwork and research approval need sufficient participant access and leadership review.","scope":"Research publication","start":"2026-11-02","targetType":"Proposed","gates":[{"name":"Multi-channel publication","due":"2027-06-30"}],"priority":6,"owners":["Celestia","Haijing"]}],"updates":{"2026-11":{"CO-01":{"owner":"Celestia / Gavin / Haijing / Monni / Ashley Lin / Ruobin","stage":"Cycle 1 · Script Initial","health":"Not assessed","progress":"Existing storytelling playbook baseline; brief-to-script design confirmed.","evidence":"","next":"Brief Configuration","commitment":"","blocker":"","updated":""},"CI-01":{"owner":"Haijing / Celestia","stage":"Experience Design","health":"Not assessed","progress":"Technical/implementation scan complete; external concepts explored; lead use case outlined.","evidence":"","next":"Environment Concept","commitment":"","blocker":"","updated":""},"BE-01":{"owner":"Celestia / Haijing / Lijin","stage":"Assessment","health":"Not assessed","progress":"Initial brief available; current needs assessment underway.","evidence":"","next":"Product Concept","commitment":"","blocker":"","updated":""},"IR-01":{"owner":"Celestia / Haijing","stage":"Research Planning","health":"Not assessed","progress":"Preliminary research and draft deck completed.","evidence":"","next":"Research Plan","commitment":"","blocker":"","updated":""},"CO-02":{"owner":"Crystal / Rain","stage":"Test Planning","health":"Not assessed","progress":"PPT selected as initial tool-testing scenario; test-case work is being scoped.","evidence":"","next":"PPT Test Cases","commitment":"","blocker":"","updated":""},"GCA-01":{"owner":"Celestia","stage":"Governance Design","health":"Not assessed","progress":"Governance workflow and access classification are being formulated.","evidence":"","next":"Workflow Proposal","commitment":"","blocker":"","updated":""}}},"asOf":"2026-11-23","description":"Interactive editorial dashboard with proposed dates. Statuses reflect the agreed Nov 2026 baseline; no future work is pre-marked complete."}</script>
+<script>
+(()=>{
+'use strict';
+const initial=JSON.parse(document.getElementById('initialData').textContent);
+const storageKey='ds-gc-creative-dashboard-v5', legacyKey='ds-gc-creative-dashboard-v4', legacyV3='ds-gc-creative-dashboard-v3', legacyV2='ds-gc-creative-dashboard-v2';
+let db=JSON.parse(JSON.stringify(initial));
+let selectedId='CO-01',view='dashboard',filter='all',query='',tab='milestones',expanded=null,month='2026-11',lastFocus=null,adding=false,draggingId=null;
+const $=(s,root=document)=>root.querySelector(s);
+const $$=(s,root=document)=>[...root.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const statusClass=s=>s==='Complete'?'complete':s==='In Progress'?'progress':s==='Blocked'?'blocked':'';
+const statuses=['To Confirm','Planned','Not Started','In Progress','Complete','Blocked','On Hold'];
+const healths=['Not assessed','On track','At risk','Blocked','On hold'];
+const td=d=>{if(!d)return '—';let a=String(d).split('-');return a.length===3?`${Number(a[2])} ${['','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][Number(a[1])]} ${a[0]}`:d};
+const short=d=>{if(!d)return 'TBC';let a=d.split('-');return `${a[2]} ${['','JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'][Number(a[1])]}`};
+const yrMonth=d=>d?.slice(0,7)||'';
+const completed=p=>p.milestones.filter(m=>m.status==='Complete').length;
+const pct=p=>p.milestones.length?Math.round(completed(p)/p.milestones.length*100):0;
+const proj=id=>db.projects.find(p=>p.id===id);
+const todayISO=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
+const midnight=d=>new Date(d+'T12:00:00').getTime();
+const safeUrl=s=>{try{const u=new URL(String(s));return ['https:','http:'].includes(u.protocol)?u.href:null}catch{return null}};
+function persist(){try{localStorage.setItem(storageKey,JSON.stringify(db));$('#syncLabel').textContent='SAVED IN BROWSER'}catch{$('#syncLabel').textContent='SESSION ONLY'} }
+function normalisePortfolio(){
+ const baseMap=new Map(initial.projects.map(p=>[p.id,p]));
+ db.projects=db.projects.filter(p=>baseMap.has(p.id)).map(p=>{
+  const basis=baseMap.get(p.id);
+  // Keep each person's spelling fixed to the approved portfolio roster.
+  // Existing milestone statuses and dates are preserved on migration.
+  const fixedMilestones=p.milestones.map(m=>({
+    ...m,
+    assignee: (typeof m.assignee==='string' ? m.assignee : '')
+      .replace(/\bRin\b/g,'Rain').trim()
+  }));
+  return {...p,priority:basis.priority,owners:[...basis.owners],owner:basis.owner,milestones:fixedMilestones};
+ }).sort((a,b)=>a.priority-b.priority);
+ for(const records of Object.values(db.updates||{})){
+  if(!records||typeof records!=='object')continue;
+  for(const [id,record] of Object.entries(records)){
+   const baseline=baseMap.get(id);if(!baseline||!record)continue;
+   if(!record.owner||record.owner===initial.projects.find(p=>p.id===id)?.owner)record.owner=baseline.owner;else if(typeof record.owner==='string')record.owner=record.owner.replace(/\bRin\b/g,'Rain');
+  }
+ }
+}
+function restore(){try{let stored=JSON.parse(localStorage.getItem(storageKey)||localStorage.getItem(legacyKey)||localStorage.getItem(legacyV3)||localStorage.getItem(legacyV2));if(stored?.schema===2&&stored?.projects?.length===6&&stored.projects.every(p=>Array.isArray(p.milestones)))db=stored}catch{}normalisePortfolio()}
+
+function toast(t){const el=$('#toast');el.textContent=t;el.hidden=false;setTimeout(()=>{el.hidden=true},3200)}
+function initTheme(){let t='light';try{t=localStorage.getItem('ds-h5-theme')||'light'}catch{}setTheme(t)}
+function setTheme(t){t=t==='dark'?'dark':'light';document.documentElement.dataset.theme=t;try{localStorage.setItem('ds-h5-theme',t)}catch{}const b=$('#themeBtn');b.textContent=t==='dark'?'Dark':'Light';b.setAttribute('aria-pressed',String(t==='dark'));b.setAttribute('aria-label',t==='dark'?'Switch to light theme':'Switch to dark theme')}
+function stat(n,caption,exp,small=false){return `<div class="stat"><div class="number ${small?'smallnumber':''}">${esc(n)}</div><div class="caption">${esc(caption)}</div><div class="explain">${esc(exp)}</div></div>`}
+function renderStats(){let total=db.projects.reduce((a,p)=>a+p.milestones.length,0),done=db.projects.reduce((a,p)=>a+completed(p),0);
+ $('#stats').innerHTML=stat(String(db.projects.length).padStart(2,'0'),'Initiatives','Active internal projects')+stat(String(total).padStart(2,'0'),'Milestones','Defined outcomes')+stat(String(done).padStart(2,'0'),'Milestones completed',`${done} of ${total} milestones marked Complete`)}
+const startAxis=midnight('2026-11-01'),endAxis=midnight('2027-07-01');
+const axisPct=d=>Math.max(0,Math.min(100,(midnight(d)-startAxis)/(endAxis-startAxis)*100));
+function renderTimeline(){let rows=db.projects.map(p=>{let a=axisPct(p.start),b=axisPct(p.target);let width=Math.max(2,b-a);return `<div class="timeline-row" role="button" tabindex="0" data-project="${esc(p.id)}" aria-label="Open ${esc(p.name)}"><div class="tline-name"><span class="tline-project">${esc(p.name)}</span><span class="tline-stream">${esc(p.workstream)}</span></div><div class="track"><div class="bar" style="left:${a.toFixed(2)}%;width:${width.toFixed(2)}%"><i class="end-dot"></i></div><div class="today-line" style="left:${axisPct(todayISO()).toFixed(2)}%"></div></div><div class="date-meta">${esc(short(p.target))}<small>${esc(p.target?.slice(0,4))}</small></div></div>`}).join('');
+ $('#timelineContents').innerHTML=`<div class="timeline-head"><div class="kicker">PROJECT</div><div class="months">${[['NOV','2026'],['DEC','2026'],['JAN','2027'],['FEB','2027'],['MAR','2027'],['APR','2027'],['MAY','2027'],['JUN','2027']].map(([m,y])=>`<span class="month"><strong>${m}</strong><small>${y}</small></span>`).join('')}</div><div class="kicker" style="text-align:right">TARGET</div></div>${rows}<div class="timeline-caption"><span>Magenta marker · Proposed project target</span><span>Nov 2026 – Jun 2027</span></div>`}
+function visibleProjects(){let ps=db.projects;if(filter==='soon'){let t=midnight(todayISO()),limit=t+30*86400000;ps=ps.filter(p=>midnight(p.target)<=limit&&midnight(p.target)>=t-86400000)}if(query)ps=ps.filter(p=>(p.name+' '+p.workstream+' '+p.id).toLowerCase().includes(query.toLowerCase()));return ps}
+function renderPortfolio(){const ps=visibleProjects();$('#portfolioRows').innerHTML=ps.length?ps.map(p=>`<div class="portfolio-row" data-project="${esc(p.id)}" role="button" tabindex="0" aria-label="Priority ${p.priority}: view ${esc(p.name)} plan"><div class="title-wrap"><span class="priority-index" aria-label="Priority ${p.priority}">${String(p.priority).padStart(2,'0')}</span><div class="project-meta"><div class="title">${esc(p.name)}</div><div class="stream">${esc(p.workstream)}</div><div class="people"><b>OWNERS</b> ${esc((p.owners||[]).join(' · ')||p.owner||'TBC')}</div></div></div><div class="stage">${esc(p.stage)}<div style="font-size:13px;color:var(--ink-3);margin-top:4px">${esc(p.status||'In Progress')}</div></div><div class="date">${esc(short(p.target))}<div style="font-size:12px;font-weight:400;color:var(--ink-3)">${esc(p.target?.slice(0,4))}</div></div><div class="prog"><div class="progress-label">${completed(p)} / ${p.milestones.length}</div><div class="meter"><div class="meter-fill" style="width:${pct(p)}%"></div></div></div><div class="arrow" style="color:var(--ink-3);text-align:right">→</div></div>`).join(''):'<p class="empty">No projects match this view. Clear filters to show the full portfolio.</p>'}
+function selStatus(current,options){return options.map(x=>`<option value="${esc(x)}" ${x===current?'selected':''}>${esc(x)}</option>`).join('')}
+function currentUpdate(id){return db.updates[month]?.[id]??{owner:'',stage:'',health:'Not assessed',progress:'',evidence:'',next:'',commitment:'',blocker:'',updated:''}}
+function renderDetail(){const p=proj(selectedId);if(!p)return;const next=p.milestones.find(m=>m.status!=='Complete');const index=db.projects.findIndex(x=>x.id===p.id);
+ $('#detail').innerHTML=`<div class="project-page-controls"><button class="page-back" data-view="dashboard">← Back to Dashboard</button><div class="project-paging"><button class="page-step" data-adjacent="-1" ${index===0?'disabled':''}>← Previous</button><span class="page-position">${index+1} / ${db.projects.length}</span><button class="page-step" data-adjacent="1" ${index===db.projects.length-1?'disabled':''}>Next →</button></div></div><div class="detail-heading"><div><div class="kicker">PRIORITY ${String(p.priority||index+1).padStart(2,"0")} &nbsp; / &nbsp; ${esc(p.workstream)}</div><h2>${esc(p.name)}</h2><p class="detail-description">${esc(p.outcome)}</p><p class="detail-team"><strong>PROJECT TEAM</strong> ${esc((p.owners||[]).join(" · ")||p.owner||"TBC")}</p><div class="detail-status-wrap"><label for="projectStatus">Project status</label><select id="projectStatus" aria-label="Edit project status">${selStatus(p.status||'In Progress',statuses)}</select></div></div><div class="target-block"><div class="kicker">PROPOSED TARGET</div><span class="t-date">${esc(short(p.target))}<small style="font-size:18px;margin-left:7px">${esc(p.target.slice(0,4))}</small></span><div class="field" style="margin-top:12px"><label for="targetDate">Edit target date</label><input id="targetDate" type="date" value="${esc(p.target)}"></div><small>${esc(p.targetLabel)}</small></div></div><div class="detail-insights"><div><div class="kicker">CURRENT STAGE</div><p class="insight-value">${esc(p.stage)}</p></div><div><div class="kicker">DELIVERY COUNT</div><p class="insight-value accent">${completed(p)} of ${p.milestones.length} complete</p></div><div><div class="kicker">NEXT MILESTONE</div><p class="insight-value">${esc(next?.name||'All milestones complete')}</p></div></div><div class="project-note"><strong>Planning note:</strong> ${esc(p.planNote)}${p.gates?.length>1?`<div style="margin-top:10px">${p.gates.map(g=>`<span style="margin-right:18px"><b>${esc(g.name)}</b> · ${esc(td(g.due))}</span>`).join('')}</div>`:''}</div><div class="tabbar"><button class="tab ${tab==='milestones'?'active':''}" data-tab="milestones">Milestones <span style="color:var(--ink-3);font-weight:400">(${p.milestones.length})</span></button><button class="tab ${tab==='monthly'?'active':''}" data-tab="monthly">Monthly update</button></div><div id="detailBody">${tab==='milestones'?renderMilestones(p):renderMonthly(p)}</div>`}
+function stageNames(p){return [...new Set(p.milestones.map(m=>m.stage).filter(Boolean))]}
+function allPeople(p){return [...new Set([...(p.owners||[]),'Crystal','Rain','Gavin','Lijin','Haijing','Ashley Lin','Ruobin','Monni','Neha','Celestia'])].filter(Boolean)}
+function stageOptions(p,current){const stages=stageNames(p);if(current&&!stages.includes(current))stages.push(current);return stages.map(x=>`<option value="${esc(x)}" ${x===current?'selected':''}>${esc(x)}</option>`).join('')}
+function renderMilestones(p){
+ const groups=[];
+ for(const m of p.milestones){let g=groups.find(g=>g.name===m.stage);if(!g){g={name:m.stage,items:[]};groups.push(g)}g.items.push(m)}
+ const people=allPeople(p), stages=stageNames(p),needsNewStage=stages.length===0;
+ const addEditor=adding?`<form class="add-editor" id="addMilestoneForm" aria-label="Create milestone">
+   <div class="kicker">NEW MILESTONE</div>
+   <div class="add-fields">
+    <div class="field wide"><label for="addName">Milestone name *</label><input id="addName" required maxlength="180" placeholder="What needs to be delivered?"></div>
+    <div class="field"><label for="addStage">Stage</label><select id="addStage" aria-label="Choose a stage">${stageOptions(p,adding===true?stages[0]:adding)}<option value="__new__">+ New stage…</option></select><input id="addNewStage" style="display:${needsNewStage?'block':'none'};margin-top:7px" maxlength="100" placeholder="New stage name" aria-label="New stage name"></div>
+    <div class="field"><label for="addAssignee">Assignee</label><input id="addAssignee" list="addPeople" placeholder="Unassigned"><datalist id="addPeople">${people.map(x=>`<option value="${esc(x)}"></option>`).join('')}</datalist></div>
+    <div class="field wide"><label for="addAcceptance">Definition of done</label><textarea id="addAcceptance" placeholder="What outcome confirms completion?"></textarea></div>
+    <div class="field"><label for="addDue">Target date</label><input id="addDue" type="date" value=""></div>
+    <div class="field"><label for="addStatus">Status</label><select id="addStatus">${selStatus('Planned',statuses)}</select></div>
+   </div>
+   <div class="add-actions"><button type="button" class="tool" data-cancel-add>Cancel</button><button type="submit" class="purple">Add milestone</button></div>
+ </form>`:'';
+ const groupsHTML=groups.length?groups.map((g,idx)=>`<div class="stage-group"><div class="stage-head"><span>${String(idx+1).padStart(2,'0')} &nbsp; / &nbsp; ${esc(g.name)}</span><span class="stage-actions"><span>${g.items.filter(x=>x.status==='Complete').length} / ${g.items.length} complete</span><button class="stage-add" type="button" data-add-stage="${esc(g.name)}" title="Add a milestone to this stage">+ Add</button></span></div>${g.items.map((m,j)=>`<div class="ms-row" data-drop-id="${esc(m.id)}"><div class="ms-line"><button type="button" draggable="true" class="drag-handle" data-drag-id="${esc(m.id)}" aria-label="Drag to reorder ${esc(m.name)}" title="Drag to reorder">⠿</button><button class="ms-summary" data-milestone="${esc(m.id)}" aria-expanded="${expanded===m.id}"><span class="ms-index">${String(j+1).padStart(2,'0')}</span><span class="ms-main"><span class="ms-title">${esc(m.name)}</span><span class="ms-assignee ${m.assignee?'assigned':'unassigned'}"><span class="ms-assignee-caption">ASSIGNEE</span><strong>${esc(m.assignee||'Unassigned')}</strong></span></span><span class="ms-date">${esc(td(m.due))}</span><span class="status ${statusClass(m.status)}">${esc(m.status)}</span><span class="expand-mark">${expanded===m.id?'−':'+'}</span></button></div>${expanded===m.id?`<div class="ms-extra"><div><div class="kicker">DEFINITION OF DONE</div><p class="ms-criteria">${esc(m.acceptance||'Not defined yet')}</p>${m.notes?`<p class="ms-help"><strong>Notes:</strong> ${esc(m.notes)}</p>`:''}${m.evidence&&safeUrl(m.evidence)?`<p class="ms-help"><a href="${esc(safeUrl(m.evidence))}" target="_blank" rel="noopener noreferrer">Open linked output ↗</a></p>`:''}<div class="milestone-actions"><button type="button" class="move-task" data-move-dir="-1" data-move-id="${esc(m.id)}" title="Move earlier within stage" aria-label="Move ${esc(m.name)} up">↑ Move up</button><button type="button" class="move-task" data-move-dir="1" data-move-id="${esc(m.id)}" title="Move later within stage" aria-label="Move ${esc(m.name)} down">↓ Move down</button><button type="button" class="delete-task" data-delete-id="${esc(m.id)}" title="Remove this milestone">Delete milestone</button></div></div><div class="ms-fields"><div class="field wide"><label for="nm-${esc(m.id)}">Milestone name</label><input id="nm-${esc(m.id)}" value="${esc(m.name)}" data-msfield="name" data-msid="${esc(m.id)}"></div><div class="field"><label for="sg-${esc(m.id)}">Stage</label><select id="sg-${esc(m.id)}" data-msfield="stage" data-msid="${esc(m.id)}">${stageOptions(p,m.stage)}</select></div><div class="field"><label for="as-${esc(m.id)}">Assignee</label><input id="as-${esc(m.id)}" type="text" autocomplete="off" value="${esc(m.assignee||'')}" placeholder="Unassigned" list="person-${esc(m.id)}" data-msfield="assignee" data-msid="${esc(m.id)}"><datalist id="person-${esc(m.id)}">${people.map(x=>`<option value="${esc(x)}"></option>`).join('')}</datalist></div><div class="field"><label for="st-${esc(m.id)}">Status</label><select id="st-${esc(m.id)}" data-msfield="status" data-msid="${esc(m.id)}">${selStatus(m.status,statuses)}</select></div><div class="field"><label for="dt-${esc(m.id)}">Target date</label><input id="dt-${esc(m.id)}" type="date" value="${esc(m.due||'')}" data-msfield="due" data-msid="${esc(m.id)}"></div><div class="field wide"><label for="ev-${esc(m.id)}">Evidence URL</label><input id="ev-${esc(m.id)}" value="${esc(m.evidence||'')}" placeholder="https://" data-msfield="evidence" data-msid="${esc(m.id)}"></div><div class="field wide"><label for="ac-${esc(m.id)}">Definition of done</label><textarea id="ac-${esc(m.id)}" data-msfield="acceptance" data-msid="${esc(m.id)}">${esc(m.acceptance)}</textarea></div><div class="field wide"><label for="de-${esc(m.id)}">Dependency / decision</label><input id="de-${esc(m.id)}" value="${esc(m.dependency||'')}" data-msfield="dependency" data-msid="${esc(m.id)}"></div><div class="field wide"><label for="no-${esc(m.id)}">Team notes</label><textarea id="no-${esc(m.id)}" data-msfield="notes" data-msid="${esc(m.id)}">${esc(m.notes||'')}</textarea></div></div></div>`:''}</div>`).join('')}</div>`).join(''):'<p class="empty">No milestones yet. Add your first milestone above.</p>';
+ return `<div class="milestone-toolbar"><span class="milestone-total">${p.milestones.length} MILESTONES</span><button class="add-milestone" type="button" data-add-stage="">+ Add milestone</button></div>${addEditor}${groupsHTML}`;
+}
+function addMilestone(){
+ const p=proj(selectedId),name=$('#addName')?.value.trim();
+ if(!p||!name){$('#addName')?.focus();return}
+ let stage=$('#addStage').value==='__new__'?$('#addNewStage').value.trim():$('#addStage').value;
+ if(!stage){$('#addNewStage').focus();toast('Enter a stage name.');return}
+ const stamp=Date.now().toString(36),id=`${p.id}-task-${stamp}-${Math.random().toString(36).slice(2,7)}`;
+ const assignee=($('#addAssignee').value||'').trim();
+ const task={id,stage,name,acceptance:$('#addAcceptance').value.trim(),status:$('#addStatus').value,due:$('#addDue').value,assignee:assignee.toLowerCase()==='unassigned'?'':assignee,evidence:'',dependency:'',notes:'',updated:todayISO()};
+ insertIntoStage(p,task);adding=false;expanded=id;persist();renderAll();
+ document.querySelector(`[data-milestone="${id}"]`)?.scrollIntoView({block:'center',behavior:'smooth'});
+ toast('Milestone added.');
+}
+function insertIntoStage(p,task){const at=p.milestones.findLastIndex(m=>m.stage===task.stage);p.milestones.splice(at<0?p.milestones.length:at+1,0,task)}
+function deleteMilestone(id){const p=proj(selectedId),ms=p?.milestones.find(m=>m.id===id);if(!ms)return;
+ if(!confirm(`Delete milestone “${ms.name}”?\nThis cannot be undone unless you have an exported JSON backup.`))return;
+ p.milestones=p.milestones.filter(m=>m.id!==id);expanded=null;persist();renderAll();toast('Milestone deleted.');
+}
+function moveMilestone(id,dir){const p=proj(selectedId),arr=p?.milestones;if(!arr)return;
+ const from=arr.findIndex(m=>m.id===id),other=from+dir;
+ if(from<0||other<0||other>=arr.length||arr[other].stage!==arr[from].stage){toast('Use drag and drop to move between stages.');return}
+ [arr[from],arr[other]]=[arr[other],arr[from]];persist();renderAll();toast('Milestone order updated.');
+}
+function changeStage(p,ms,newStage){if(ms.stage===newStage)return;const a=p.milestones,i=a.findIndex(x=>x.id===ms.id);if(i<0)return;a.splice(i,1);ms.stage=newStage;insertIntoStage(p,ms)}
+function dragReorder(fromId,toId,after){
+ const p=proj(selectedId),a=p?.milestones;
+ if(!a||fromId===toId)return false;
+ const from=a.findIndex(m=>m.id===fromId),to=a.findIndex(m=>m.id===toId);
+ if(from<0||to<0)return false;
+ const moved=a.splice(from,1)[0],target=a.find(m=>m.id===toId);
+ moved.stage=target.stage;
+ const t=a.indexOf(target);a.splice(t+(after?1:0),0,moved);
+ expanded=null;persist();renderAll();toast('Milestone reordered.');return true;
+}
+function clearDragIndicators(){document.querySelectorAll('.ms-row.drag-before,.ms-row.drag-after,.ms-row.dragging').forEach(el=>el.classList.remove('drag-before','drag-after','dragging'))}
+let lastDragPlacement=null;
+document.addEventListener('dragstart',e=>{
+ const handle=e.target.closest?.('[data-drag-id]');if(!handle)return;
+ draggingId=handle.dataset.dragId;lastDragPlacement=null;
+ e.dataTransfer.effectAllowed='move';e.dataTransfer.setData('text/plain',draggingId);
+ handle.closest('.ms-row')?.classList.add('dragging');
+});
+document.addEventListener('dragover',e=>{
+ const target=e.target.closest?.('[data-drop-id]');if(!draggingId||!target||target.dataset.dropId===draggingId)return;
+ e.preventDefault();e.dataTransfer.dropEffect='move';clearDragIndicators();
+ const bounds=target.getBoundingClientRect(),after=e.clientY>=bounds.top+bounds.height/2;
+ lastDragPlacement={to:target.dataset.dropId,after};target.classList.add(after?'drag-after':'drag-before');
+});
+document.addEventListener('drop',e=>{
+ const target=e.target.closest?.('[data-drop-id]');if(!draggingId||!target)return;
+ e.preventDefault();const from=draggingId,to=target.dataset.dropId;
+ const rect=target.getBoundingClientRect(),after=e.clientY>=rect.top+rect.height/2;
+ draggingId=null;lastDragPlacement=null;clearDragIndicators();dragReorder(from,to,after);
+});
+document.addEventListener('dragend',()=>{draggingId=null;lastDragPlacement=null;clearDragIndicators()});
+function months(){let out=[];for(let year=2026;year<=2027;year++)for(let m=1;m<=12;m++){let mm=`${year}-${String(m).padStart(2,'0')}`;if(mm>='2026-11'&&mm<='2027-07')out.push(mm)}return out}
+function renderMonthly(p){let upd=currentUpdate(p.id),valid=months();return `<div class="monthbar"><div><div class="kicker">MONTHLY TEAM CHECK-IN</div><p class="month-copy" style="margin-top:6px"></p></div><select class="monthselect" id="monthSelect" aria-label="Review month">${valid.map(x=>`<option ${x===month?'selected':''} value="${x}">${esc(new Date(x+'-15').toLocaleString('en-GB',{month:'long',year:'numeric'}))}</option>`).join('')}</select></div><div class="update-grid"><div class="field"><label for="monthlyProgress">Progress this month</label><textarea id="monthlyProgress" placeholder="What was delivered?">${esc(upd.progress||'')}</textarea></div><div class="field"><label for="monthlyNext">Next-month commitment</label><textarea id="monthlyNext" placeholder="One specific outcome for next month">${esc(upd.commitment||'')}</textarea></div><div class="field"><label for="monthlyBlocker">Support / decision required</label><textarea id="monthlyBlocker" placeholder="What's blocking delivery?">${esc(upd.blocker||'')}</textarea></div><div><div class="field"><label for="monthlyHealth">Project health</label><select id="monthlyHealth" class="form-input">${selStatus(upd.health||'Not assessed',healths)}</select></div><div class="field" style="margin-top:16px"><label for="monthlyOwner">Monthly update owner / team</label><input id="monthlyOwner" class="form-input" value="${esc(upd.owner||p.owner||'')}" placeholder="Name / Team"></div><div class="field" style="margin-top:16px"><label for="monthlyEvidence">Output link</label><input id="monthlyEvidence" class="form-input" value="${esc(upd.evidence||'')}" placeholder="https://"></div></div></div><div class="update-action"><span class="savehint">${upd.updated?`Last updated · ${esc(upd.updated)}`:'No update date recorded'}</span><button class="purple" id="saveMonthly">Save monthly update</button></div>`}
+function renderNavigator(){const ps=db.projects;$('#navigator').innerHTML=ps.map((p,i)=>`<button class="navtile ${view==='project'&&selectedId===p.id?'active':''}" data-project="${esc(p.id)}"><span class="code">PRIORITY ${String(p.priority||i+1).padStart(2,"0")} · ${esc(p.workstream)}</span><div><div class="name">${esc(p.name)}</div><div class="due" style="margin-top:11px">${esc(td(p.target))}</div></div></button>`).join('')}
+function renderPageTabs(){const nav=$('#pageTabs');nav.innerHTML=`<button class="page-tab ${view==='dashboard'?'active':''}" data-view="dashboard" aria-current="${view==='dashboard'?'page':'false'}">Dashboard</button>`+db.projects.map((p,i)=>`<button class="page-tab ${view==='project'&&selectedId===p.id?'active':''}" data-project="${esc(p.id)}" aria-current="${view==='project'&&selectedId===p.id?'page':'false'}">${esc(p.name)}</button>`).join('')}
+function syncView(){document.body.classList.toggle('project-mode',view==='project');$$('[data-dashboard-section]').forEach(el=>el.hidden=view!=='dashboard');$('#detail').hidden=view!=='project';renderPageTabs();$('#footerStatus').textContent=view==='project'?'':''}
+function renderAll(){renderStats();renderTimeline();renderPortfolio();renderDetail();renderNavigator();syncView()}
+function navigate(viewName,id=null,push=true){if(viewName==='project'&&!proj(id))return;view=viewName;if(id)selectedId=id;tab='milestones';expanded=null;adding=false;if(push&&location.origin!=='null'){const hash=view==='dashboard'?'#dashboard':'#project='+encodeURIComponent(selectedId);history.pushState({view,id:selectedId},'',hash)}renderAll();closeOverview();closeNotes();window.scrollTo({top:0,behavior:'instant'});const active=$('.page-tab.active');active?.scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'})}
+function changeSelected(id){navigate('project',id)}
+function openOverview(){closeNotes();lastFocus=document.activeElement;renderNavigator();$('#overviewOverlay').hidden=false;document.body.style.overflow='hidden';$('[data-close="overview"]').focus()}
+function closeOverview(){const el=$('#overviewOverlay');if(el.hidden)return;el.hidden=true;document.body.style.overflow='';lastFocus?.focus?.()}
+function openNotes(){closeOverview();lastFocus=document.activeElement;$('#notesPanel').hidden=false;$('[data-close="notes"]').focus()}
+function closeNotes(){const el=$('#notesPanel');if(el.hidden)return;el.hidden=true;lastFocus?.focus?.()}
+
+// Export a standards-compliant .xlsx snapshot entirely in-browser; JSON remains the editable backup.
+function xlsxEscape(v){return String(v??'').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]/g,'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;')}
+function xlsxCol(n){let o='';for(n++;n;n=Math.floor((n-1)/26))o=String.fromCharCode(65+(n-1)%26)+o;return o}
+function xlsxSheet(rows,widths=[],percentCol=-1){
+ const maxCol=rows[0]?.length||1;
+ const cols=widths.map((w,i)=>`<col min="${i+1}" max="${i+1}" width="${w}" customWidth="1"/>`).join('');
+ const xmlRows=rows.map((row,r)=>{
+  const cells=row.map((v,c)=>{
+    if(v===null||v===undefined||v==='')return '';
+    const ref=xlsxCol(c)+(r+1),style=r===0?' s="1"':(percentCol===c?' s="2"':'');
+    if(r>0&&typeof v==='number'&&Number.isFinite(v))return `<c r="${ref}"${style}><v>${v}</v></c>`;
+    const txt=xlsxEscape(v).slice(0,32767);
+    return `<c r="${ref}"${style} t="inlineStr"><is><t xml:space="preserve">${txt}</t></is></c>`;
+  }).join('');return `<row r="${r+1}">${cells}</row>`;
+ }).join('');
+ const last=xlsxCol(maxCol-1),end=rows.length;
+ return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><dimension ref="A1:${last}${end}"/><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/><selection pane="bottomLeft" activeCell="A2" sqref="A2"/></sheetView></sheetViews><sheetFormatPr defaultRowHeight="17"/><cols>${cols}</cols><sheetData>${xmlRows}</sheetData><autoFilter ref="A1:${last}${end}"/></worksheet>`;
+}
+function xlsxSnapshot(){
+ const projects=[...db.projects].sort((a,b)=>(a.priority||99)-(b.priority||99));
+ const overview=[['Priority','Project','Workstream','Project Team','Current Stage','Project Status','Health','Target Date','Target Deliverable','Milestones','Completed','Completion %','Next Milestone']];
+ const milestones=[['Priority','Project','Workstream','Stage','Milestone','Assignee','Status','Target Date','Definition of Done','Evidence URL','Dependency / Decision','Notes','Updated On']];
+ for(const p of projects){
+  const ms=p.milestones||[],done=ms.filter(x=>x.status==='Complete').length;
+  overview.push([p.priority||'',p.name,p.workstream,(p.owners||[]).join(', ')||p.owner||'',p.stage,p.status||'',p.health||'Not assessed',p.target||'',p.targetLabel||'',ms.length,done,ms.length?done/ms.length:0,p.next||'']);
+  for(const m of ms)milestones.push([p.priority||'',p.name,p.workstream,m.stage||'',m.name||'',m.assignee||'Unassigned',m.status||'',m.due||'',m.acceptance||'',m.evidence||'',m.dependency||'',m.notes||'',m.updated||'']);
+ }
+ const updates=[['Month','Project','Workstream','Project Team','Update Owner','Stage','Health','Progress This Month','Evidence URL','Next Milestone','Next-month Commitment','Support / Decision','Updated On']];
+ for(const month of Object.keys(db.updates||{}).sort()){
+  for(const p of projects){const u=db.updates[month]?.[p.id];if(!u)continue;
+   updates.push([month,p.name,p.workstream,(p.owners||[]).join(', ')||p.owner||'',u.owner||'',u.stage||'',u.health||'',u.progress||'',u.evidence||'',u.next||'',u.commitment||'',u.blocker||'',u.updated||'']);
+  }
+ }
+ return [
+  {name:'Portfolio Overview',content:xlsxSheet(overview,[12,39,27,40,27,20,17,18,38,14,14,17,28],11)},
+  {name:'Milestones',content:xlsxSheet(milestones,[12,40,27,30,34,24,18,18,70,40,43,50,18])},
+  {name:'Monthly Updates',content:xlsxSheet(updates,[14,40,27,40,23,25,17,62,40,33,52,46,18])}
+ ];
+}
+function crc32(bytes){
+ let crc=0xffffffff;
+ for(const byte of bytes){crc^=byte;for(let k=0;k<8;k++)crc=(crc>>>1)^((crc&1)?0xedb88320:0)}
+ return (crc^0xffffffff)>>>0;
+}
+function makeZip(entries){
+ const enc=new TextEncoder(),locals=[],centres=[];
+ let offset=0;
+ const u16=(arr,i,n)=>{arr[i]=n&255;arr[i+1]=(n>>>8)&255};
+ const u32=(arr,i,n)=>{arr[i]=n&255;arr[i+1]=(n>>>8)&255;arr[i+2]=(n>>>16)&255;arr[i+3]=(n>>>24)&255};
+ for(const [filename,contents] of entries){
+  const path=enc.encode(filename),data=enc.encode(contents),sum=crc32(data);
+  const lh=new Uint8Array(30+path.length);
+  u32(lh,0,0x04034b50);u16(lh,4,20);u16(lh,6,0x0800);u16(lh,8,0);
+  u32(lh,14,sum);u32(lh,18,data.length);u32(lh,22,data.length);u16(lh,26,path.length);lh.set(path,30);
+  locals.push(lh,data);
+  const ch=new Uint8Array(46+path.length);
+  u32(ch,0,0x02014b50);u16(ch,4,20);u16(ch,6,20);u16(ch,8,0x0800);u16(ch,10,0);
+  u32(ch,16,sum);u32(ch,20,data.length);u32(ch,24,data.length);u16(ch,28,path.length);u32(ch,42,offset);ch.set(path,46);
+  centres.push(ch);offset+=lh.length+data.length;
+ }
+ const centerBytes=centres.reduce((a,x)=>a+x.length,0);
+ const end=new Uint8Array(22);u32(end,0,0x06054b50);u16(end,8,entries.length);u16(end,10,entries.length);u32(end,12,centerBytes);u32(end,16,offset);
+ return new Blob([...locals,...centres,end],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+}
+function makeXlsxBlob(){
+ const sheets=xlsxSnapshot();
+ const ns='http://schemas.openxmlformats.org/spreadsheetml/2006/main';
+ const rel='http://schemas.openxmlformats.org/officeDocument/2006/relationships';
+ const wbXml=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="${ns}" xmlns:r="${rel}"><bookViews><workbookView/></bookViews><sheets>${sheets.map((s,i)=>`<sheet name="${xlsxEscape(s.name)}" sheetId="${i+1}" r:id="rId${i+1}"/>`).join('')}</sheets></workbook>`;
+ const wbr=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${sheets.map((s,i)=>`<Relationship Id="rId${i+1}" Type="${rel}/worksheet" Target="worksheets/sheet${i+1}.xml"/>`).join('')}<Relationship Id="rId${sheets.length+1}" Type="${rel}/styles" Target="styles.xml"/></Relationships>`;
+ const types=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${sheets.map((s,i)=>`<Override PartName="/xl/worksheets/sheet${i+1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>`;
+ const styles=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="${ns}"><fonts count="2"><font><sz val="11"/><name val="Arial"/><color rgb="FF202021"/></font><font><b/><sz val="11"/><name val="Arial"/><color rgb="FFFFFFFF"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF2C2C2C"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="3"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1"/><xf numFmtId="10" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/></cellXfs></styleSheet>`;
+ const files=[['[Content_Types].xml',types],['_rels/.rels',`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="${rel}/officeDocument" Target="xl/workbook.xml"/></Relationships>`],['xl/workbook.xml',wbXml],['xl/_rels/workbook.xml.rels',wbr],['xl/styles.xml',styles],...sheets.map((s,i)=>[`xl/worksheets/sheet${i+1}.xml`,s.content])];
+ return makeZip(files);
+}
+function exportExcel(){
+ try{
+  const blob=makeXlsxBlob(),link=document.createElement('a'),url=URL.createObjectURL(blob);
+  link.href=url;link.download=`GC_Creative_Project_Blueprint_${todayISO()}.xlsx`;
+  document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+  toast('Excel downloaded: portfolio, milestones and monthly updates.');
+ }catch(e){console.error('Excel export failed',e);alert('Unable to export Excel: '+e.message)}
+}
+
+function exportData(){db.lastExport=todayISO();const data=JSON.stringify(db,null,2),blob=new Blob([data],{type:'application/json'});const link=document.createElement('a');let u=URL.createObjectURL(blob);link.href=u;link.download=`DS_Creative_Portfolio_${todayISO()}.json`;document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(u),500);toast('JSON backup downloaded. Share it to pass edits to colleagues.');}
+async function importData(file){if(!file)return;try{const txt=await file.text();let obj=JSON.parse(txt);if(obj.schema!==2||!Array.isArray(obj.projects)||obj.projects.length!==6||!obj.projects.every(p=>p.id&&Array.isArray(p.milestones))||!obj.updates||typeof obj.updates!=='object')throw Error('Wrong file format');if(!confirm('Replace all locally saved dashboard edits with this imported portfolio?'))return;db=obj;normalisePortfolio();persist();renderAll();closeNotes();toast('Imported six project plans.')}catch(e){alert('Could not import: '+e.message)}finally{$('#fileImport').value=''}}
+function updateMilestone(input){
+ const p=proj(selectedId),ms=p?.milestones.find(m=>m.id===input.dataset.msid);if(!ms)return;
+ const k=input.dataset.msfield,value=input.value;
+ if(k==='name'&&!value.trim()){toast('Milestone name cannot be empty.');renderDetail();return}
+ if(k==='stage')changeStage(p,ms,value);
+ else if(k==='assignee')ms.assignee=value.trim().toLowerCase()==='unassigned'?'':value.trim();
+ else ms[k]=k==='name'?value.trim():value;
+ ms.updated=todayISO();persist();let y=window.scrollY;renderAll();window.scrollTo(0,y);toast('Milestone updated.');
+}
+function saveMonth(){let p=proj(selectedId),record={owner:$('#monthlyOwner').value.trim(),stage:p.stage,health:$('#monthlyHealth').value,progress:$('#monthlyProgress').value.trim(),evidence:$('#monthlyEvidence').value.trim(),next:p.next||'',commitment:$('#monthlyNext').value.trim(),blocker:$('#monthlyBlocker').value.trim(),updated:todayISO()};if(!db.updates[month])db.updates[month]={};db.updates[month][p.id]=record;p.owner=record.owner;p.health=record.health;persist();renderDetail();toast(`Saved ${month} monthly update.`)}
+$('#themeBtn').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+$('#overviewBtn').addEventListener('click',openOverview);$('#notesBtn').addEventListener('click',openNotes);
+$('#exportBtn').addEventListener('click',exportData);$('#excelExportBtn').addEventListener('click',exportExcel);$('#importBtn').addEventListener('click',()=>$('#fileImport').click());
+$('#moreBtn').addEventListener('click',openNotes);$('#notesExport').addEventListener('click',exportData);$('#notesExcelExport').addEventListener('click',exportExcel);$('#notesImport').addEventListener('click',()=>$('#fileImport').click());$('#fileImport').addEventListener('change',e=>importData(e.target.files[0]));
+$('#resetBtn').addEventListener('click',()=>{if(confirm('Restore the original November 2026 baseline? This removes local edits unless you exported a backup.')){db=JSON.parse(JSON.stringify(initial));persist();renderAll();closeNotes();toast('Baseline restored')}});
+document.addEventListener('click',e=>{const back=e.target.closest('[data-view]');if(back?.dataset.view==='dashboard'){navigate('dashboard');return}const step=e.target.closest('[data-adjacent]');if(step){const index=db.projects.findIndex(p=>p.id===selectedId),next=db.projects[index+Number(step.dataset.adjacent)];if(next)navigate('project',next.id);return}const closer=e.target.closest('[data-close]');if(closer){closer.dataset.close==='overview'?closeOverview():closeNotes();return}const project=e.target.closest('[data-project]');if(project){changeSelected(project.dataset.project);return}const fil=e.target.closest('[data-filter]');if(fil){filter=fil.dataset.filter;$$('[data-filter]').forEach(b=>b.classList.toggle('active',b===fil));renderPortfolio();return}const t=e.target.closest('[data-tab]');if(t){tab=t.dataset.tab;expanded=null;adding=false;renderDetail();return}const add=e.target.closest('[data-add-stage]');if(add){adding=add.dataset.addStage||true;expanded=null;renderDetail();requestAnimationFrame(()=>{$('#addName')?.focus();$('#addMilestoneForm')?.scrollIntoView({block:'nearest',behavior:'smooth'})});return}if(e.target.closest('[data-cancel-add]')){adding=false;renderDetail();return}const del=e.target.closest('[data-delete-id]');if(del){deleteMilestone(del.dataset.deleteId);return}const move=e.target.closest('[data-move-id]');if(move){moveMilestone(move.dataset.moveId,Number(move.dataset.moveDir));return}const m=e.target.closest('[data-milestone]');if(m){adding=false;expanded=expanded===m.dataset.milestone?null:m.dataset.milestone;renderDetail();return}if(e.target.id==='saveMonthly'){saveMonth();return}});
+document.addEventListener('change',e=>{if(e.target.id==='projectStatus'){const p=proj(selectedId);p.status=e.target.value;persist();renderAll();toast('Project status updated.');}else if(e.target.id==='targetDate'){const p=proj(selectedId);p.target=e.target.value||p.target;p.targetType='Edited';if(p.gates?.length)p.gates[p.gates.length-1].due=p.target;persist();renderAll();toast('Project target changed locally.')}else if(e.target.id==='addStage'){const field=$('#addNewStage');field.style.display=e.target.value==='__new__'?'block':'none';if(e.target.value==='__new__')field.focus()}else if(e.target.dataset.msfield){updateMilestone(e.target)}else if(e.target.id==='monthSelect'){month=e.target.value;renderDetail()}});
+document.addEventListener('submit',e=>{if(e.target.id==='addMilestoneForm'){e.preventDefault();addMilestone();}});
+$('#projectSearch').addEventListener('input',e=>{query=e.target.value;renderPortfolio()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#overviewOverlay').hidden)closeOverview();else if(!$('#notesPanel').hidden)closeNotes()}const item=document.activeElement;if((e.key==='Enter'||e.key===' ')&&item?.dataset?.project){e.preventDefault();changeSelected(item.dataset.project)}});
+restore();db.projects.forEach(p=>{if(!p.status)p.status='In Progress'});
+const fromHash=()=>{const hash=decodeURIComponent(location.hash||'');if(hash.startsWith('#project=')&&proj(hash.slice(9))){view='project';selectedId=hash.slice(9)}else view='dashboard'};
+fromHash();window.addEventListener('popstate',()=>{fromHash();renderAll();window.scrollTo(0,0)});
+initTheme();renderAll();$('#loadbar').style.width='100%';
+})();
+</script>
+</body></html>
